@@ -4,7 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Terms of Service — Remind AI</title>
-
+  <meta name="description" content="Terms of Service for Remind AI, operated by Blue Sirius Participações Ltda.">
+  <link rel="canonical" href="https://getremindai.app/terms">
+  <link rel="alternate" hreflang="en" href="https://getremindai.app/terms">
+  <link rel="alternate" hreflang="pt-BR" href="https://getremindai.app/pt/terms">
+  <link rel="alternate" hreflang="x-default" href="https://getremindai.app/terms">
+  
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -83,6 +88,59 @@
     .legal a { color: var(--accent); text-decoration: none; }
     .legal a:hover { text-decoration: underline; }
 
+    /* Data type cards */
+    .data-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .data-icon {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: var(--accent-soft);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px; flex-shrink: 0;
+    }
+    .data-card-title { font-size: 14px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+    .data-card-desc { font-size: 13px; color: var(--muted); line-height: 1.55; }
+
+    /* Highlight box */
+    .highlight-box {
+      background: #EDFBF3;
+      border: 1.5px solid #33B373;
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin: 24px 0;
+    }
+    .highlight-box p { color: #1A4A35; margin-bottom: 0; font-size: 15px; line-height: 1.7; }
+    .highlight-title { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #1E8A57; margin-bottom: 8px; }
+
+    .highlight-box ul { margin-bottom: 0; }
+    .highlight-box ul li { color: #1A4A35; }
+    .highlight-box strong { color: #123A28; }
+
+    /* Provider table */
+    .table-wrap { overflow-x: auto; margin-bottom: 14px; border: 1px solid var(--border); border-radius: 16px; background: white; }
+    .legal table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 520px; }
+    .legal th { text-align: left; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: var(--muted); background: var(--surface); padding: 12px 16px; border-bottom: 1px solid var(--border); }
+    .legal td { color: #4A5068; line-height: 1.6; padding: 12px 16px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .legal tr:last-child td { border-bottom: none; }
+
+    /* TOC */
+    .toc-item {
+      display: flex; align-items: center; gap: 10px;
+      padding: 9px 0; border-bottom: 1px solid var(--border);
+      text-decoration: none; color: #4A5068; font-size: 14px;
+      transition: color 0.15s;
+    }
+    .toc-item:last-child { border-bottom: none; }
+    .toc-item:hover { color: var(--accent); }
+    .toc-num { font-size: 12px; font-weight: 700; color: var(--accent); min-width: 22px; }
+  
     /* Highlighted callout box */
     .callout {
       background: #FFF8ED;
@@ -102,17 +160,13 @@
       margin: 24px 0;
     }
     .limit-box p { color: var(--muted); margin-bottom: 0; }
-
-    /* TOC */
-    .toc-item {
-      display: flex; align-items: center; gap: 10px;
-      padding: 9px 0; border-bottom: 1px solid var(--border);
-      text-decoration: none; color: #4A5068; font-size: 14px;
-      transition: color 0.15s;
-    }
-    .toc-item:last-child { border-bottom: none; }
-    .toc-item:hover { color: var(--accent); }
-    .toc-num { font-size: 12px; font-weight: 700; color: var(--accent); min-width: 22px; }
+    .legal code { font-size: 13px; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 1px 6px; }
+    .entity-card { background: white; border: 1px solid var(--border); border-radius: 16px; padding: 4px 24px; margin: 8px 0 18px; }
+    .lang-toggle { display: inline-flex; gap: 4px; padding: 4px; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; }
+    .lang-toggle a { font-size: 13px; font-weight: 600; color: var(--muted); text-decoration: none; padding: 6px 14px; border-radius: 999px; transition: color 0.15s, background-color 0.15s; }
+    .lang-toggle a:hover { color: var(--accent); }
+    .lang-toggle a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .lang-toggle a[aria-current="page"] { background: white; color: var(--text); box-shadow: 0 1px 4px rgba(26,28,43,0.08); }
   </style>
 </head>
 <body>
@@ -120,13 +174,13 @@
 <!-- NAV -->
 <nav class="hero-bg sticky top-0 z-50" style="border-bottom:1px solid rgba(255,255,255,0.06);">
   <div class="max-w-6xl mx-auto px-6 h-[62px] flex items-center justify-between">
-    <a href="index.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;">
-      <img src="brand_assets/Remind AI logo.png" alt="Remind AI" style="width:34px;height:34px;border-radius:9px;">
+    <a href="/" style="display:flex;align-items:center;gap:10px;text-decoration:none;">
+      <img src="/brand_assets/Remind%20AI%20logo.png" alt="Remind AI" style="width:34px;height:34px;border-radius:9px;">
       <span style="font-size:17px;font-weight:600;color:white;">Remind AI</span>
     </a>
     <div class="hidden md:flex items-center gap-8">
-      <a href="index.html#features" class="nav-link">Features</a>
-      <a href="index.html#pricing" class="nav-link">Pricing</a>
+      <a href="/#features" class="nav-link">Features</a>
+      <a href="/#pricing" class="nav-link">Pricing</a>
     </div>
     <a href="#" class="appstore-btn">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
@@ -140,7 +194,7 @@
   <div class="max-w-3xl mx-auto text-center">
     <p style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.6px;color:#9BA3FF;margin-bottom:14px;">Legal</p>
     <h1 class="font-display text-white" style="font-size:clamp(36px,5vw,56px);letter-spacing:-0.03em;line-height:1.08;margin-bottom:16px;">Terms of Service</h1>
-    <p style="font-size:15px;color:rgba(255,255,255,0.5);">Last updated: May 31, 2026</p>
+    <p style="font-size:15px;color:rgba(255,255,255,0.5);">Last updated: December 13, 2026</p>
   </div>
 </section>
 <div style="height:60px;background:linear-gradient(to bottom,#080A1C,#FCFCFF);"></div>
@@ -148,182 +202,217 @@
 <!-- CONTENT -->
 <main class="max-w-3xl mx-auto px-6 pb-24">
 
-  <!-- Intro note -->
-  <p style="font-size:15px;color:#4A5068;line-height:1.75;margin-bottom:8px;">
-    Please read these Terms of Service carefully before downloading or using the Remind AI application. By accessing or using the Service, you agree to be bound by these Terms.
-  </p>
+  <nav aria-label="Language" style="display:flex;justify-content:center;margin:-8px 0 32px;">
+    <div class="lang-toggle">
+      <a href="/terms" hreflang="en" lang="en" aria-current="page">English</a>
+      <a href="/pt/terms" hreflang="pt-BR" lang="pt-BR">Português</a>
+    </div>
+  </nav>
+
+  <p style="font-size:15px;color:#4A5068;line-height:1.75;margin-bottom:8px;">Please read these Terms of Service ("Terms") carefully before downloading or using the Remind AI application. They are a binding agreement between you and <strong>Blue Sirius Participações Ltda</strong>, the Brazilian company that develops and operates Remind AI. By downloading, installing or using the Service, you agree to these Terms and acknowledge our <a href="/privacy">Privacy Policy</a>.</p>
 
   <!-- Table of contents -->
   <div style="background:#F5F7FC;border:1px solid #E6E8F0;border-radius:20px;padding:24px 28px;margin:32px 0;">
     <p style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.3px;color:#737A8C;margin-bottom:14px;">Contents</p>
-    <a href="#s1"  class="toc-item"><span class="toc-num">1</span> Interpretation and Definitions</a>
-    <a href="#s2"  class="toc-item"><span class="toc-num">2</span> Agreement to Terms</a>
-    <a href="#s3"  class="toc-item"><span class="toc-num">3</span> Eligibility</a>
-    <a href="#s4"  class="toc-item"><span class="toc-num">4</span> Description of Service</a>
-    <a href="#s5"  class="toc-item"><span class="toc-num">5</span> No Liability for Missed or Incomplete Reminders</a>
-    <a href="#s6"  class="toc-item"><span class="toc-num">6</span> AI Features Disclaimer</a>
-    <a href="#s7"  class="toc-item"><span class="toc-num">7</span> Subscriptions and Billing</a>
-    <a href="#s8"  class="toc-item"><span class="toc-num">8</span> User Data and iCloud</a>
-    <a href="#s9"  class="toc-item"><span class="toc-num">9</span> Intellectual Property</a>
-    <a href="#s10" class="toc-item"><span class="toc-num">10</span> Prohibited Uses</a>
-    <a href="#s11" class="toc-item"><span class="toc-num">11</span> Third-Party Services</a>
-    <a href="#s12" class="toc-item"><span class="toc-num">12</span> Termination</a>
-    <a href="#s13" class="toc-item"><span class="toc-num">13</span> Disclaimer of Warranties</a>
-    <a href="#s14" class="toc-item"><span class="toc-num">14</span> Limitation of Liability</a>
-    <a href="#s15" class="toc-item"><span class="toc-num">15</span> Governing Law</a>
-    <a href="#s16" class="toc-item"><span class="toc-num">16</span> Changes to These Terms</a>
-    <a href="#s17" class="toc-item"><span class="toc-num">17</span> Contact Information</a>
+    <a href="#s1" class="toc-item"><span class="toc-num">1</span> Who We Are and Definitions</a>
+    <a href="#s2" class="toc-item"><span class="toc-num">2</span> Agreement to Terms</a>
+    <a href="#s3" class="toc-item"><span class="toc-num">3</span> Eligibility and Minimum Age</a>
+    <a href="#s4" class="toc-item"><span class="toc-num">4</span> Description of Service</a>
+    <a href="#s5" class="toc-item"><span class="toc-num">5</span> Reminders, Notifications and Critical Use</a>
+    <a href="#s6" class="toc-item"><span class="toc-num">6</span> AI Features</a>
+    <a href="#s7" class="toc-item"><span class="toc-num">7</span> Plans, Usage Limits and Fair Use</a>
+    <a href="#s8" class="toc-item"><span class="toc-num">8</span> Subscriptions, Billing and Cancellation</a>
+    <a href="#s9" class="toc-item"><span class="toc-num">9</span> Your Data, iCloud and Our Servers</a>
+    <a href="#s10" class="toc-item"><span class="toc-num">10</span> Information About Other People (People and Notes)</a>
+    <a href="#s11" class="toc-item"><span class="toc-num">11</span> Acceptable Use</a>
+    <a href="#s12" class="toc-item"><span class="toc-num">12</span> Intellectual Property and Licence</a>
+    <a href="#s13" class="toc-item"><span class="toc-num">13</span> Feedback</a>
+    <a href="#s14" class="toc-item"><span class="toc-num">14</span> Third-Party Services</a>
+    <a href="#s15" class="toc-item"><span class="toc-num">15</span> Apple-Specific Terms</a>
+    <a href="#s16" class="toc-item"><span class="toc-num">16</span> Suspension and Termination</a>
+    <a href="#s17" class="toc-item"><span class="toc-num">17</span> Disclaimer of Warranties</a>
+    <a href="#s18" class="toc-item"><span class="toc-num">18</span> Limitation of Liability</a>
+    <a href="#s19" class="toc-item"><span class="toc-num">19</span> Changes to These Terms</a>
+    <a href="#s20" class="toc-item"><span class="toc-num">20</span> Governing Law and Disputes</a>
+    <a href="#s21" class="toc-item"><span class="toc-num">21</span> General</a>
+    <a href="#s22" class="toc-item"><span class="toc-num">22</span> Contact</a>
   </div>
 
   <div class="legal">
-
-    <!-- 1 -->
-    <h2 id="s1">1. Interpretation and Definitions</h2>
-
-    <h3>1.1 Interpretation</h3>
-    <p>Capitalized terms have the meanings provided in this Section or otherwise defined throughout these Terms. Definitions apply whether terms appear in singular or plural form.</p>
-
+    
+    <h2 id="s1">1. Who We Are and Definitions</h2>
+    <h3>1.1 The Company</h3>
+    <p>Remind AI is developed and operated by <strong>BLUE SIRIUS PARTICIPAÇÕES LTDA</strong> ("Company", "we", "us", "our"), a sociedade empresária limitada registered in Brazil.</p>
+    <div class="entity-card"><ul style="margin:12px 0;">
+      <li><strong>CNPJ:</strong> 67.257.966/0001-80</li>
+      <li><strong>Registered address:</strong> Rua Funchal, 65, Apt. 1501, Vila Olímpia, São Paulo – SP, 04551-060, Brazil</li>
+      <li><strong>Support email:</strong> <a href="mailto:contact@getremindai.app">contact@getremindai.app</a></li>
+      <li><strong>Data Protection Officer (Encarregado):</strong> Daniel Guimarães Mattos — <a href="mailto:contact@getremindai.app">contact@getremindai.app</a> (subject line "LGPD / Privacy")</li>
+    </ul></div>
     <h3>1.2 Definitions</h3>
     <ul>
-      <li><strong>Application</strong> means the iOS mobile application titled "Remind AI," including all related features, content, and updates.</li>
-      <li><strong>Company, We, Us, or Our</strong> means the developer and operator of Remind AI.</li>
-      <li><strong>Device</strong> means any Apple iOS device capable of running the Application.</li>
-      <li><strong>Service</strong> means the Application and any associated software, content, or features offered by the Company.</li>
-      <li><strong>Subscription</strong> means a paid plan granting ongoing access to the Service, processed through the Apple App Store.</li>
-      <li><strong>You</strong> means the individual downloading or using the Service.</li>
+      <li><strong>Application</strong> means the iOS app "Remind AI", including all features, content and updates.</li>
+      <li><strong>Device</strong> means an Apple iOS device that can run the Application.</li>
+      <li><strong>Service</strong> means the Application and any related software, servers, content or features we provide.</li>
+      <li><strong>Subscription</strong> means a paid plan that gives you access to the Service, sold through the Apple App Store.</li>
+      <li><strong>AI Features</strong> means the features that use an artificial intelligence model to interpret your text or voice input, such as the Chat tab.</li>
+      <li><strong>You</strong> means the individual who downloads or uses the Service.</li>
     </ul>
-
-    <!-- 2 -->
+    
     <h2 id="s2">2. Agreement to Terms</h2>
-    <p>By downloading, installing, or using the Service, You acknowledge that You have read, understood, and agreed to be bound by these Terms and our <a href="privacy.html">Privacy Policy</a>. If You do not agree, You must not use the Service.</p>
-
-    <!-- 3 -->
-    <h2 id="s3">3. Eligibility</h2>
-    <p>You must be at least 13 years old to use the Service. By using the Service, You represent and warrant that You meet this requirement. If You are between 13 and 17 years old, You may only use the Service with the consent and supervision of a parent or legal guardian.</p>
-
-    <!-- 4 -->
+    <p>By downloading, installing or using the Service, you confirm that you have read, understood and agree to these Terms. If you do not agree, do not use the Service. If you use the Service in a country whose mandatory laws give you additional rights, these Terms apply only to the extent those laws allow.</p>
+    
+    <h2 id="s3">3. Eligibility and Minimum Age</h2>
+    <p>You must be <strong>at least 16 years old</strong> to use the Service. By using the Service, you confirm that you meet this requirement. The Service is not directed to anyone under 16, and we do not knowingly collect personal data from anyone under 16. If we learn that a user is under 16, we may suspend access and will delete any data we hold about them. If you believe someone under 16 is using the Service, contact us at <a href="mailto:contact@getremindai.app">contact@getremindai.app</a>.</p>
+    
     <h2 id="s4">4. Description of Service</h2>
-    <p>Remind AI is a personal productivity application for iOS that allows You to create, manage, and receive notifications for reminders using natural language input, voice input, and a manual form. The Service also includes a personal contact management layer ("People") that allows You to associate reminders and private notes with individuals You choose to add.</p>
-    <p>The Service is designed as a personal organizational tool only. It is not a safety system, an emergency alert system, or a substitute for professional services of any kind.</p>
-
-    <!-- 5 — KEY SECTION -->
-    <h2 id="s5">5. No Liability for Missed or Incomplete Reminders</h2>
-
+    <p>Remind AI is a personal productivity app for iOS. It lets you create, manage and receive notifications for reminders by typing or speaking naturally (Chat), or by using a manual form. It also includes a private personal-relationship layer ("People") where you can link reminders and private notes to people you choose to add.</p>
+    <p>The Service is a <strong>personal organisational tool only</strong>. It is not a medical device, a medication-management tool, a safety or emergency alert system, or a substitute for professional services of any kind.</p>
+    
+    <h2 id="s5">5. Reminders, Notifications and Critical Use</h2>
     <div class="callout">
       <p class="callout-title">⚠ Important — Please Read</p>
-      <p>Remind AI is a convenience tool. We do not guarantee that any reminder will be delivered, seen, or acted upon in time. You are solely responsible for fulfilling any obligation, task, or commitment — regardless of whether a reminder was created, scheduled, delivered, or acknowledged.</p>
+      <p>Remind AI is a convenience tool. Reminders are delivered as standard iOS notifications, and we cannot guarantee that any reminder will be delivered, seen or acted on in time. You remain responsible for your own obligations, whether or not a reminder was created.</p>
     </div>
-
-    <p>Without limiting the above, the Company expressly disclaims all liability for:</p>
+    <p>How notifications work, so you can rely on them appropriately:</p>
     <ul>
-      <li>Any reminder that was not delivered due to device settings, Do Not Disturb mode, notification permissions being disabled, iOS system behavior, internet connectivity issues, or any other reason outside our control;</li>
-      <li>Any reminder that was delivered but not seen, dismissed, snoozed, or otherwise not acted upon by You;</li>
-      <li>Any financial loss, missed appointment, missed deadline, damaged relationship, legal consequence, health consequence, or any other harm arising from Your failure — for any reason — to complete, fulfill, or act on a task, obligation, or commitment, whether or not a reminder existed for it;</li>
-      <li>Any inaccuracy in the parsed date, time, recurrence, or content of a reminder created through the AI chat interface;</li>
-      <li>Any reminder that failed to recur correctly due to device or system behavior.</li>
+      <li>Reminders are scheduled <strong>locally on your Device by iOS</strong>, using the standard notification interruption level. <strong>Focus modes, Do Not Disturb, Sleep, Low Power Mode, disabled notification permissions, or other device settings can silence or delay them.</strong></li>
+      <li>iOS limits how many notifications an app can have scheduled at once. Remind AI keeps the <strong>soonest 60 upcoming notifications</strong> scheduled and refreshes the rest when you open the app. If you have more than that scheduled, later ones depend on you opening the app.</li>
+      <li>Deleting the app, changing the Device's date or time zone, restoring a backup, or iCloud sync problems can affect scheduled notifications.</li>
     </ul>
-    <p><strong>You acknowledge that Remind AI is not a life-safety device and must not be relied upon as the sole means of remembering time-sensitive, legally binding, medically important, or otherwise critical obligations.</strong> Always maintain independent records for commitments that carry meaningful consequences.</p>
-
-    <!-- 6 -->
-    <h2 id="s6">6. AI Features Disclaimer</h2>
-    <p>The Service uses an AI language model to parse natural language input and extract reminder details such as title, date, time, and recurrence. This parsing is automated and may be inaccurate. The Company does not guarantee that the AI will correctly interpret any given input.</p>
-    <p>You are responsible for reviewing and confirming the details of every reminder created through the AI chat interface before relying on it. The Company is not liable for errors in AI-generated reminder details.</p>
-    <p>When You submit text or voice input through the chat interface, that content is transmitted to a third-party AI provider for processing. See Section 11 and our <a href="privacy.html">Privacy Policy</a> for details.</p>
-
-    <!-- 7 -->
-    <h2 id="s7">7. Subscriptions and Billing</h2>
-    <p>Access to the Service requires a paid subscription. Subscriptions are offered on a monthly or annual basis and are processed exclusively through the <strong>Apple App Store</strong>. Apple's terms and conditions govern all payment processing, billing, renewals, and refunds.</p>
-    <p>A <strong>3-day free trial</strong> is offered on both subscription tiers. Your subscription begins on the date You initiate the trial. If You do not cancel before the trial period ends, You will be automatically charged for the selected plan.</p>
-    <p>Subscriptions automatically renew unless cancelled at least 24 hours before the end of the current billing period. You may manage and cancel your subscription at any time through your Apple ID account settings. We do not process refunds directly — all refund requests must be submitted to Apple.</p>
-
-    <!-- 8 -->
-    <h2 id="s8">8. User Data and iCloud</h2>
-    <p>Your reminders, contacts, and private notes are stored in your personal iCloud account using Apple's CloudKit private database. This data is stored on your own iCloud quota and is not accessible to the Company. We do not collect, store, or have access to your reminder data or personal notes.</p>
-    <p>The Company has no ability to restore data lost due to iCloud account issues, device loss, or deletion. You are responsible for maintaining your iCloud account in good standing.</p>
-
-    <!-- 9 -->
-    <h2 id="s9">9. Intellectual Property</h2>
-    <p>All rights in the Service — including the application code, design, graphics, brand assets, and any content created by the Company — are owned exclusively by the Company or its licensors. These Terms do not grant You any ownership rights in the Service.</p>
-    <p>You may not copy, modify, distribute, sell, reverse engineer, decompile, or create derivative works from any part of the Service.</p>
-
-    <!-- 10 -->
-    <h2 id="s10">10. Prohibited Uses</h2>
-    <p>You agree not to use the Service to:</p>
+    <p><strong>Do not use Remind AI as the only way to remember medication doses, medical treatments, life-safety tasks, legal or court deadlines, or any other mission-critical obligation.</strong> The sample reminders shown during onboarding are illustrations only and do not mean the Service is suitable for medical or medication use. Always keep an independent record of commitments that carry meaningful consequences.</p>
+    <p>To the extent permitted by applicable law, we are not responsible for losses caused by a reminder that was not delivered or not seen because of device settings, iOS behaviour, connectivity, or other causes outside our reasonable control, or by your decision not to act on a reminder. This does not limit any liability that cannot be limited under applicable law (see Section 18).</p>
+    
+    <h2 id="s6">6. AI Features</h2>
+    <h3>6.1 How the AI Features work</h3>
+    <p>The Chat tab uses a third-party large language model provided by <strong>Anthropic</strong> to turn what you type or say into a reminder (title, date, time, recurrence and linked person). Before your first Chat request, the app asks for your <strong>explicit permission</strong> to send this data to Anthropic. You can withdraw that permission at any time in the app's Settings; if you do, the Chat tab's AI parsing stops and you can keep creating reminders manually.</p>
+    <h3>6.2 What is sent</h3>
+    <p>When you submit a Chat message, the following passes <strong>in transit</strong> through our Cloudflare Worker proxy to Anthropic: the text you typed or the on-device transcript of what you said; the first names of up to 200 people in your People list; the full name of any person you @-mention; your Device's local date, time and time zone; and the title, date/time and repeat setting of one earlier reminder your message may refer to. Details are in Section 4 of our <a href="/privacy">Privacy Policy</a>.</p>
+    <h3>6.3 AI output can be wrong</h3>
+    <p>AI output is generated automatically and <strong>may be inaccurate, incomplete or misinterpret your request</strong> (for example, the wrong date, time, person or recurrence). You must <strong>review and confirm every reminder</strong> created by the AI before relying on it. AI output is not professional, medical, legal or financial advice.</p>
+    <h3>6.4 Changes to AI models and providers</h3>
+    <p>We may change, update, replace or remove the AI models, model versions and service providers used by the Service — for example to improve quality, reduce cost, or meet legal or security requirements. Features may behave differently after a change. If we make a material change to which providers receive your data or how it is handled, we will update our Privacy Policy and notify you in the app or the App Store release notes before the change takes effect, where reasonably possible.</p>
+    
+    <h2 id="s7">7. Plans, Usage Limits and Fair Use</h2>
+    <h3>7.1 Plan limits</h3>
+    <p>The Service is offered in two subscription tiers. Current limits are:</p>
     <ul>
-      <li>Violate any applicable law or regulation;</li>
-      <li>Attempt to reverse engineer, decompile, or extract source code from the Application;</li>
-      <li>Circumvent, disable, or interfere with any security or access control mechanism;</li>
-      <li>Use the Service to harass, stalk, or harm any individual;</li>
-      <li>Access the Service through automated means or scripts;</li>
-      <li>Resell, sublicense, or otherwise commercialize access to the Service.</li>
+      <li><strong>Personal Memory:</strong> up to <strong>50 active reminders</strong> and up to 10 private notes per person.</li>
+      <li><strong>Ultra Memory:</strong> up to <strong>400 active reminders</strong> and unlimited private notes per person.</li>
     </ul>
-
-    <!-- 11 -->
-    <h2 id="s11">11. Third-Party Services</h2>
-    <p>The Service integrates with or depends on the following third-party services:</p>
+    <p>Completed or deleted reminders do not count towards the active-reminder limit. Current plan details are shown in the app before you subscribe. We will not reduce the limits of a plan you have already paid for during the current billing period.</p>
+    <h3>7.2 Fair use of AI Features</h3>
+    <p>AI Features have real per-request costs, so they are provided subject to fair use. <strong>Currently, each Device can make up to 50 AI Chat requests per UTC day</strong>, on every plan. To protect the Service for everyone, we may <strong>adjust these limits, introduce monthly AI request caps per plan,</strong> and <strong>enforce daily or monthly limits on AI requests per Device or account, rate-limit or temporarily throttle requests, and block automated, scripted, abusive or unusually heavy use</strong>. When a limit is reached, the app will tell you, and you can still create and manage reminders manually. Limits may vary by plan and may change over time; material reductions will be communicated in advance in the app or the App Store release notes.</p>
+    
+    <h2 id="s8">8. Subscriptions, Billing and Cancellation</h2>
     <ul>
-      <li><strong>Apple App Store</strong> — subscription billing, distribution, and device notifications;</li>
-      <li><strong>Apple iCloud / CloudKit</strong> — private data storage;</li>
-      <li><strong>Anthropic (Claude Haiku)</strong> — AI language model used to parse natural language reminder input, accessed via a secure proxy. Text submitted through the chat interface is sent to Anthropic's API for processing. Anthropic's privacy policy governs their handling of this data;</li>
-      <li><strong>Cloudflare Workers</strong> — serverless proxy infrastructure used to route AI requests securely.</li>
+      <li>Access to the Service requires a paid Subscription, offered monthly or annually and sold <strong>exclusively through the Apple App Store</strong>. Payment is <strong>charged to your Apple ID account</strong> when you confirm the purchase (or when any free trial ends).</li>
+      <li>A <strong>3-day free trial</strong> may be offered. If you do not cancel at least 24 hours before the trial ends, your Subscription starts and you are charged automatically.</li>
+      <li>Subscriptions <strong>renew automatically</strong> for the same period and price unless cancelled <strong>at least 24 hours before the end of the current period</strong>. Your Apple ID is charged for renewal within 24 hours before the period ends.</li>
+      <li><strong>To manage or cancel:</strong> open <strong>Settings → [your name] → Subscriptions</strong> on your iPhone, select Remind AI, and choose Cancel Subscription. See Apple's guide: <a href="https://support.apple.com/en-us/118428" target="_blank" rel="noopener noreferrer">Cancel a subscription from Apple</a>. Deleting the app does not cancel a Subscription.</li>
+      <li>Refunds are handled by Apple under Apple's policies; request one at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a>. This does not limit any refund or withdrawal right you have under mandatory consumer law (for example, the Brazilian Consumer Defence Code).</li>
+      <li>We may change Subscription prices for future periods. Apple will notify you of price increases as required by its rules, and you can cancel before the new price applies.</li>
     </ul>
-    <p>The Company is not responsible for the availability, accuracy, or practices of any third-party service. Your use of third-party services is governed by their respective terms and privacy policies.</p>
-
-    <!-- 12 -->
-    <h2 id="s12">12. Termination</h2>
-    <p>The Company may suspend or terminate Your access to the Service at any time, with or without notice, if You violate these Terms or engage in conduct that the Company, in its sole discretion, determines to be harmful or inappropriate. Upon termination, all rights granted to You under these Terms immediately cease.</p>
-    <p>You may stop using the Service and cancel your subscription at any time through your Apple ID account settings.</p>
-
-    <!-- 13 -->
-    <h2 id="s13">13. Disclaimer of Warranties</h2>
-    <p>THE SERVICE IS PROVIDED ON AN <strong>"AS IS"</strong> AND <strong>"AS AVAILABLE"</strong> BASIS WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED. TO THE FULLEST EXTENT PERMITTED BY LAW, THE COMPANY EXPRESSLY DISCLAIMS ALL WARRANTIES, INCLUDING BUT NOT LIMITED TO:</p>
+    
+    <h2 id="s9">9. Your Data, iCloud and Our Servers</h2>
+    <p><strong>Where your content lives.</strong> Your reminders, people and private notes are stored in <strong>your own iCloud account</strong> using Apple's CloudKit private database. We cannot access, read, restore or back up that data.</p>
+    <p><strong>If iCloud is unavailable.</strong> If iCloud or CloudKit is not available on your Device (for example, you are not signed in to iCloud or iCloud Drive is turned off), the app stores your data <strong>only locally on your Device</strong>. In the rare case that local storage also fails, the app keeps data <strong>in memory only</strong> for that session, and it will be lost when the app closes. Locally stored data does not sync, is not backed up by us, and is <strong>deleted if you uninstall the app or reset the Device</strong>.</p>
+    <p><strong>What passes through our servers.</strong> <strong>We do not store your reminder content, People list or notes on our servers.</strong> To provide the AI Features, the data listed in Section 6.2 passes <strong>in transit</strong> through our Cloudflare Worker proxy to Anthropic, solely to parse your request. Our proxy does not store that content and does not write it to our logs. We do keep limited, pseudonymous technical records (an App Attest device key, request and daily usage counters, and network data processed by Cloudflare) to secure the Service and prevent abuse, as described in our <a href="/privacy">Privacy Policy</a>. Device authentication records expire automatically after 90 days of inactivity.</p>
+    <p>We are not able to recover data lost because of iCloud account issues, device loss, deletion, or the local-only fallback described above.</p>
+    
+    <h2 id="s10">10. Information About Other People (People and Notes)</h2>
+    <p>The People feature lets you store names and private notes about other people who are not Remind AI users. You are responsible for that information. In particular:</p>
     <ul>
-      <li>Merchantability or fitness for a particular purpose;</li>
-      <li>Accuracy, reliability, or completeness of any reminder, notification, or AI output;</li>
-      <li>Uninterrupted or error-free operation of the Service;</li>
-      <li>That notifications will be delivered on time or at all;</li>
-      <li>Non-infringement of third-party rights.</li>
+      <li>You must have a <strong>lawful basis, and where required the person's consent</strong>, to record information about them, and you must use it only for your own personal, non-commercial purposes.</li>
+      <li><strong>Do not enter unnecessary sensitive information about others</strong>, such as health, religious or political beliefs, sexual life, ethnic origin, biometric or financial data, or information about children.</li>
+      <li>Do not use the Service to harass, stalk, profile or harm anyone.</li>
     </ul>
-    <p>No advice or information obtained from the Company or through the Service creates any warranty not expressly stated here.</p>
-
-    <!-- 14 — KEY SECTION -->
-    <h2 id="s14">14. Limitation of Liability</h2>
-
-    <div class="limit-box">
-      <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COMPANY, ITS AFFILIATES, DIRECTORS, EMPLOYEES, OR LICENSORS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING BUT NOT LIMITED TO:</p>
-    </div>
-
+    <p>Your private notes are stored in your own iCloud account and are generally covered by the personal-use exemption in Article 4, I of Brazil's General Data Protection Law (Lei 13.709/2018, "LGPD") as regards your own use. When you use the Chat, Blue Sirius processes contact first names (and any @-mentioned full name) <strong>only in transit, at your direction, and solely to parse your reminder</strong>, as described in our Privacy Policy.</p>
+    
+    <h2 id="s11">11. Acceptable Use</h2>
+    <p>You agree not to:</p>
     <ul>
-      <li>Loss of profits, revenue, data, goodwill, or business opportunities;</li>
-      <li>Damages arising from Your failure to complete, fulfill, or act on any reminder, task, or obligation;</li>
-      <li>Damages arising from a missed appointment, missed deadline, missed medication, missed payment, or any other missed event — whether or not a reminder was set;</li>
-      <li>Damages arising from incorrect AI parsing of reminder input;</li>
-      <li>Damages arising from notification delivery failures due to device settings, iOS behavior, or network conditions;</li>
-      <li>Any other damages arising from Your use of or inability to use the Service.</li>
+      <li>violate any applicable law or anyone's rights;</li>
+      <li>reverse engineer, decompile, or attempt to extract the source code of the Application or our proxy, except where the law expressly permits it;</li>
+      <li>circumvent, disable or interfere with any security, App Attest, rate-limiting or access-control mechanism;</li>
+      <li>attempt <strong>prompt injection, jailbreaking</strong>, or otherwise manipulate the AI Features to produce content or behaviour other than parsing your reminders, or to extract our system prompts, keys or configuration;</li>
+      <li>use the Service to generate unlawful, harmful or abusive content;</li>
+      <li>access the Service through bots, scripts or other automated means, or send requests that are not made through the genuine Application;</li>
+      <li>resell, sublicense or commercially exploit access to the Service; or</li>
+      <li>use the Service to harass, stalk, or harm any individual.</li>
     </ul>
-
-    <p>In all cases, <strong>the Company's total cumulative liability to You shall not exceed the greater of: (a) the total amount You paid for the Service in the twelve (12) months preceding the event giving rise to the claim, or (b) ten dollars (USD $10.00).</strong></p>
-
-    <p>Some jurisdictions do not allow the exclusion or limitation of certain damages. In such jurisdictions, the Company's liability is limited to the fullest extent permitted by law.</p>
-
-    <!-- 15 -->
-    <h2 id="s15">15. Governing Law</h2>
-    <p>These Terms are governed by and construed in accordance with applicable law. Any dispute arising from these Terms or your use of the Service shall be resolved through good-faith negotiation in the first instance. If unresolved, disputes shall be submitted to binding arbitration on an individual basis. Class actions and representative proceedings are not permitted.</p>
-
-    <!-- 16 -->
-    <h2 id="s16">16. Changes to These Terms</h2>
-    <p>The Company reserves the right to update or modify these Terms at any time. When material changes are made, we will update the "Last Updated" date at the top of this page. Your continued use of the Service after any changes constitutes your acceptance of the revised Terms. We encourage You to review these Terms periodically.</p>
-
-    <!-- 17 -->
-    <h2 id="s17">17. Contact Information</h2>
-    <p>If you have any questions about these Terms of Service, please contact us:</p>
-    <p><strong>Email:</strong> <a href="mailto:contact@getremindai.app">contact@getremindai.app</a></p>
+    <p>We may suspend or limit access to the AI Features or the Service if we reasonably believe you are breaching this Section.</p>
+    
+    <h2 id="s12">12. Intellectual Property and Licence</h2>
+    <p>All rights in the Service — including code, design, graphics, brand assets and content created by us — belong to the Company or its licensors. Subject to these Terms, we grant you a <strong>personal, limited, non-exclusive, non-transferable, revocable licence</strong> to use the Application on Apple-branded Devices that you own or control, as permitted by the Usage Rules in the Apple Media Services Terms and Conditions. You keep all rights to the content you create in the app.</p>
+    
+    <h2 id="s13">13. Feedback</h2>
+    <p>If you send us suggestions, ideas or feedback about the Service, you grant us a free, worldwide, perpetual, irrevocable licence to use them for any purpose without obligation to you. We are not required to use any feedback. This does not transfer ownership of your reminders, notes or other personal content.</p>
+    
+    <h2 id="s14">14. Third-Party Services</h2>
+    <p>The Service depends on the following third-party providers:</p>
+    <ul>
+      <li><strong>Apple</strong> — App Store distribution and billing, iCloud/CloudKit private storage, App Attest device verification, on-device speech recognition, and push/notification services.</li>
+      <li><strong>Anthropic, PBC</strong> — the AI model (Claude) that parses Chat input, under Anthropic's <a href="https://www.anthropic.com/legal/commercial-terms" target="_blank" rel="noopener noreferrer">Commercial Terms</a> and <a href="https://www.anthropic.com/legal/data-processing-addendum" target="_blank" rel="noopener noreferrer">Data Processing Addendum</a>. Anthropic does <strong>not use API data to train its models</strong>, and retains API inputs and outputs for <strong>up to 30 days</strong>, or longer if a request is flagged for a usage-policy violation or retention is required by law (<a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data" target="_blank" rel="noopener noreferrer">Anthropic retention details</a>).</li>
+      <li><strong>Cloudflare, Inc.</strong> — Cloudflare Workers hosts our proxy, which securely routes AI requests and stores pseudonymous device-authentication records.</li>
+      <li><strong>RevenueCat, Inc.</strong> — validates App Store purchases and manages Subscription status.</li>
+    </ul>
+    <p>We select providers that are contractually bound (through data processing agreements) to protect personal data with a level of protection equal to or greater than that described in our Privacy Policy. Your use of Apple services is also governed by Apple's own terms. We are not responsible for outages of third-party services outside our reasonable control.</p>
+    
+    <h2 id="s15">15. Apple-Specific Terms</h2>
+    <p>These Terms are between you and the Company only, <strong>not with Apple Inc.</strong> ("Apple"). The Company, not Apple, is solely responsible for the Application and its content. In addition:</p>
+    <ul>
+      <li><strong>Licence:</strong> your licence is limited to using the Application on Apple-branded products you own or control, as permitted by the App Store Usage Rules.</li>
+      <li><strong>Maintenance and support:</strong> the Company alone is responsible for maintenance and support. <strong>Apple has no obligation to provide any maintenance or support services</strong> for the Application.</li>
+      <li><strong>Warranty:</strong> to the extent any warranty applies, the Company is responsible for it. If the Application fails to conform to an applicable warranty, you may notify Apple, and Apple will refund the purchase price (if any) for the Application. To the maximum extent permitted by law, <strong>Apple has no other warranty obligation</strong> with respect to the Application.</li>
+      <li><strong>Product claims:</strong> the Company, not Apple, is responsible for addressing any claims by you or a third party relating to the Application, including product liability claims, claims that it fails to meet legal or regulatory requirements, and consumer-protection, privacy or similar claims.</li>
+      <li><strong>Intellectual property:</strong> if a third party claims the Application or your use of it infringes their intellectual property rights, the Company, not Apple, is responsible for investigating, defending, settling and discharging that claim.</li>
+      <li><strong>Legal compliance:</strong> you confirm you are not located in a country subject to a U.S. Government embargo or designated as "terrorist supporting", and are not on any U.S. Government list of prohibited or restricted parties.</li>
+      <li><strong>Third-party beneficiary:</strong> Apple and its subsidiaries are third-party beneficiaries of these Terms and, once you accept them, may enforce them against you.</li>
+    </ul>
+    
+    <h2 id="s16">16. Suspension and Termination</h2>
+    <p>You may stop using the Service at any time and cancel your Subscription as described in Section 8. We may suspend or terminate your access if you materially breach these Terms, if required by law, or to protect the Service, other users or third parties. Where reasonably possible and lawful, we will tell you why. Sections that by their nature should survive termination (including Sections 12, 13, 17, 18 and 20) survive.</p>
+    
+    <h2 id="s17">17. Disclaimer of Warranties</h2>
+    <p>To the extent permitted by applicable law, the Service is provided <strong>"as is" and "as available"</strong>. We do not warrant that the Service will be uninterrupted or error-free, that notifications will always be delivered on time, or that AI output will be accurate or complete.</p>
+    <p><strong>Nothing in these Terms excludes or limits any warranty, guarantee or right that cannot be excluded under applicable law, including the non-waivable rights of consumers under the Brazilian Consumer Defence Code (Lei 8.078/1990, "CDC") or the consumer laws of your country of residence.</strong></p>
+    
+    <h2 id="s18">18. Limitation of Liability</h2>
+    <p>To the extent permitted by applicable law, the Company is not liable for indirect, incidental, special or consequential losses, or for loss of profits, data or goodwill, arising from your use of or inability to use the Service, including losses caused by a missed reminder that results from the factors described in Section 5 or from inaccurate AI output you did not review. To the extent permitted by applicable law, our total liability for any claim relating to the Service is limited to the amount you paid for the Service in the 12 months before the event giving rise to the claim.</p>
+    <p><strong>Nothing in these Terms excludes or limits liability that cannot be excluded or limited under applicable law, including liability for fraud, gross negligence, wilful misconduct, death or personal injury caused by negligence, or non-waivable consumer protection rights (including under Article 51, I of the CDC).</strong> In jurisdictions that do not allow certain limitations, those limitations do not apply to you.</p>
+    
+    <h2 id="s19">19. Changes to These Terms</h2>
+    <p>We may update these Terms to reflect changes in the Service, the law or our providers. We will update the "Last updated" date and, for material changes, notify you in the app or in the App Store release notes <strong>at least 15 days before</strong> they take effect, unless a faster change is required by law or for security reasons. If you do not agree to the updated Terms, you may stop using the Service and cancel your Subscription before they take effect.</p>
+    
+    <h2 id="s20">20. Governing Law and Disputes</h2>
+    <ul>
+      <li>These Terms are governed by the <strong>laws of the Federative Republic of Brazil</strong>, including the CDC, the Marco Civil da Internet (Lei 12.965/2014) and the LGPD.</li>
+      <li>If you are a consumer, you may bring any claim in the courts of <strong>your own domicile</strong> (Article 101, I of the CDC; Article 8 of the Marco Civil da Internet). Otherwise, the courts of the city of São Paulo – SP, Brazil, have jurisdiction.</li>
+      <li>If you live outside Brazil, you also keep the protection of any mandatory consumer laws of your country of residence, and you may bring claims in the courts where the law allows.</li>
+      <li><strong>There is no mandatory arbitration and no class-action or collective-action waiver.</strong> We encourage you to contact us first at <a href="mailto:contact@getremindai.app">contact@getremindai.app</a> so we can try to resolve the issue informally; Brazilian consumers may also use the public platform <a href="https://www.consumidor.gov.br" target="_blank" rel="noopener noreferrer">consumidor.gov.br</a> or their local Procon. Nothing here prevents you from going to court or to a consumer-protection authority.</li>
+    </ul>
+    
+    <h2 id="s21">21. General</h2>
+    <ul>
+      <li><strong>Entire agreement:</strong> these Terms, together with our Privacy Policy, are the entire agreement between you and the Company about the Service and replace any earlier terms.</li>
+      <li><strong>Severability:</strong> if any provision is found invalid or unenforceable, it will be limited to the minimum extent necessary and the rest of these Terms remain in full effect.</li>
+      <li><strong>Assignment:</strong> you may not transfer your rights under these Terms without our consent. We may transfer these Terms in connection with a merger, acquisition, corporate reorganisation or sale of assets, provided your rights are not reduced.</li>
+      <li><strong>No waiver:</strong> failing to enforce a provision is not a waiver of our right to do so later.</li>
+      <li><strong>Language:</strong> these Terms are available in English and Portuguese. If there is any conflict and you are a consumer resident in Brazil, the Portuguese version prevails.</li>
+    </ul>
+    
+    <h2 id="s22">22. Contact</h2>
+    <p><strong>BLUE SIRIUS PARTICIPAÇÕES LTDA</strong> — CNPJ 67.257.966/0001-80<br>
+      Rua Funchal, 65, Apt. 1501, Vila Olímpia, São Paulo – SP, 04551-060, Brazil<br>
+      Support: <a href="mailto:contact@getremindai.app">contact@getremindai.app</a><br>
+      Data Protection Officer (Encarregado): Daniel Guimarães Mattos — <a href="mailto:contact@getremindai.app">contact@getremindai.app</a></p>
 
   </div>
 
   <!-- Back link -->
   <div style="margin-top:48px;padding-top:32px;border-top:1px solid #E6E8F0;">
-    <a href="index.html" style="display:inline-flex;align-items:center;gap:8px;color:#5963F2;font-size:14px;font-weight:600;text-decoration:none;">
+    <a href="/" style="display:inline-flex;align-items:center;gap:8px;color:#5963F2;font-size:14px;font-weight:600;text-decoration:none;">
       ← Back to Remind AI
     </a>
   </div>
@@ -335,16 +424,16 @@
   <div class="max-w-6xl mx-auto px-6 py-12">
     <div class="flex flex-col md:flex-row items-center justify-between gap-6">
       <div style="display:flex;align-items:center;gap:10px;">
-        <img src="brand_assets/Remind AI logo.png" alt="Remind AI" style="width:30px;height:30px;border-radius:8px;opacity:0.75;">
+        <img src="/brand_assets/Remind%20AI%20logo.png" alt="Remind AI" style="width:30px;height:30px;border-radius:8px;opacity:0.75;">
         <span style="font-size:14px;font-weight:600;color:rgba(255,255,255,0.5);">Remind AI</span>
       </div>
       <div style="display:flex;align-items:center;gap:32px;">
-        <a href="privacy.html" class="footer-link">Privacy Policy</a>
-        <a href="terms.html" class="footer-link" style="color:rgba(255,255,255,0.65);">Terms of Service</a>
-        <a href="company.html" class="footer-link">Company</a>
+        <a href="/privacy" class="footer-link">Privacy Policy</a>
+        <a href="/terms" class="footer-link" style="color:rgba(255,255,255,0.65);" aria-current="page">Terms of Service</a>
+        <a href="/company" class="footer-link">Company</a>
         <a href="#" class="footer-link">App Store</a>
       </div>
-      <span style="font-size:13px;color:rgba(255,255,255,0.2);">© 2026 Remind AI · iOS 17+</span>
+      <span style="font-size:13px;color:rgba(255,255,255,0.2);">© 2026 Blue Sirius Participações Ltda · CNPJ 67.257.966/0001-80 · iOS 17+</span>
     </div>
   </div>
 </footer>

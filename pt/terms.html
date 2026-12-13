@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Termos de Uso — Remind AI</title>
+  <meta name="description" content="Termos de Uso do Remind AI, operado pela Blue Sirius Participações Ltda.">
+  <link rel="canonical" href="https://getremindai.app/pt/terms">
+  <link rel="alternate" hreflang="en" href="https://getremindai.app/terms">
+  <link rel="alternate" hreflang="pt-BR" href="https://getremindai.app/pt/terms">
+  <link rel="alternate" hreflang="x-default" href="https://getremindai.app/terms">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Instrument Serif"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --accent: #5963F2;
+      --accent-soft: #EBEDFF;
+      --bg: #FCFCFF;
+      --surface: #F5F7FC;
+      --border: #E6E8F0;
+      --text: #1A1C2B;
+      --muted: #737A8C;
+    }
+
+    body { background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+
+    .hero-bg {
+      background: #080A1C;
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% 0%, rgba(89,99,242,0.4) 0%, transparent 65%),
+        radial-gradient(ellipse 40% 40% at 90% 50%, rgba(89,99,242,0.1) 0%, transparent 55%);
+    }
+
+    .nav-link { color: rgba(255,255,255,0.6); font-size: 15px; font-weight: 500; text-decoration: none; transition: color 0.15s; }
+    .nav-link:hover { color: white; }
+
+    .appstore-btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: white; color: #1A1C2B; padding: 10px 18px;
+      border-radius: 12px; font-weight: 600; font-size: 14px; text-decoration: none;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+      transition: transform 0.2s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.2s ease;
+    }
+    .appstore-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.2); }
+
+    .footer-link { font-size: 14px; color: rgba(255,255,255,0.35); text-decoration: none; transition: color 0.15s; }
+    .footer-link:hover { color: rgba(255,255,255,0.75); }
+
+    /* Legal prose */
+    .legal h2 {
+      font-size: 18px; font-weight: 700; color: var(--text);
+      margin-top: 48px; margin-bottom: 12px; padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .legal h3 {
+      font-size: 15px; font-weight: 600; color: var(--text);
+      margin-top: 24px; margin-bottom: 8px;
+    }
+    .legal p {
+      font-size: 15px; color: #4A5068; line-height: 1.75;
+      margin-bottom: 14px;
+    }
+    .legal ul {
+      margin-bottom: 14px; padding-left: 20px;
+    }
+    .legal ul li {
+      font-size: 15px; color: #4A5068; line-height: 1.75;
+      margin-bottom: 6px; list-style: disc;
+    }
+    .legal strong { color: var(--text); font-weight: 600; }
+    .legal a { color: var(--accent); text-decoration: none; }
+    .legal a:hover { text-decoration: underline; }
+
+    /* Data type cards */
+    .data-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .data-icon {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: var(--accent-soft);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px; flex-shrink: 0;
+    }
+    .data-card-title { font-size: 14px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+    .data-card-desc { font-size: 13px; color: var(--muted); line-height: 1.55; }
+
+    /* Highlight box */
+    .highlight-box {
+      background: #EDFBF3;
+      border: 1.5px solid #33B373;
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin: 24px 0;
+    }
+    .highlight-box p { color: #1A4A35; margin-bottom: 0; font-size: 15px; line-height: 1.7; }
+    .highlight-title { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #1E8A57; margin-bottom: 8px; }
+
+    .highlight-box ul { margin-bottom: 0; }
+    .highlight-box ul li { color: #1A4A35; }
+    .highlight-box strong { color: #123A28; }
+
+    /* Provider table */
+    .table-wrap { overflow-x: auto; margin-bottom: 14px; border: 1px solid var(--border); border-radius: 16px; background: white; }
+    .legal table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 520px; }
+    .legal th { text-align: left; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: var(--muted); background: var(--surface); padding: 12px 16px; border-bottom: 1px solid var(--border); }
+    .legal td { color: #4A5068; line-height: 1.6; padding: 12px 16px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .legal tr:last-child td { border-bottom: none; }
+
+    /* TOC */
+    .toc-item {
+      display: flex; align-items: center; gap: 10px;
+      padding: 9px 0; border-bottom: 1px solid var(--border);
+      text-decoration: none; color: #4A5068; font-size: 14px;
+      transition: color 0.15s;
+    }
+    .toc-item:last-child { border-bottom: none; }
+    .toc-item:hover { color: var(--accent); }
+    .toc-num { font-size: 12px; font-weight: 700; color: var(--accent); min-width: 22px; }
+  
+    /* Highlighted callout box */
+    .callout {
+      background: #FFF8ED;
+      border: 1.5px solid #FFD080;
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin: 24px 0;
+    }
+    .callout p { color: #5A4010; margin-bottom: 0; }
+    .callout-title { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #B37800; margin-bottom: 8px; }
+
+    .limit-box {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin: 24px 0;
+    }
+    .limit-box p { color: var(--muted); margin-bottom: 0; }
+    .legal code { font-size: 13px; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 1px 6px; }
+    .entity-card { background: white; border: 1px solid var(--border); border-radius: 16px; padding: 4px 24px; margin: 8px 0 18px; }
+    .lang-toggle { display: inline-flex; gap: 4px; padding: 4px; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; }
+    .lang-toggle a { font-size: 13px; font-weight: 600; color: var(--muted); text-decoration: none; padding: 6px 14px; border-radius: 999px; transition: color 0.15s, background-color 0.15s; }
+    .lang-toggle a:hover { color: var(--accent); }
+    .lang-toggle a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .lang-toggle a[aria-current="page"] { background: white; color: var(--text); box-shadow: 0 1px 4px rgba(26,28,43,0.08); }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="hero-bg sticky top-0 z-50" style="border-bottom:1px solid rgba(255,255,255,0.06);">
+  <div class="max-w-6xl mx-auto px-6 h-[62px] flex items-center justify-between">
+    <a href="/" style="display:flex;align-items:center;gap:10px;text-decoration:none;">
+      <img src="/brand_assets/Remind%20AI%20logo.png" alt="Remind AI" style="width:34px;height:34px;border-radius:9px;">
+      <span style="font-size:17px;font-weight:600;color:white;">Remind AI</span>
+    </a>
+    <div class="hidden md:flex items-center gap-8">
+      <a href="/#features" class="nav-link">Recursos</a>
+      <a href="/#pricing" class="nav-link">Preços</a>
+    </div>
+    <a href="#" class="appstore-btn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+      Baixar
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero-bg" style="padding:64px 24px 72px;">
+  <div class="max-w-3xl mx-auto text-center">
+    <p style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.6px;color:#9BA3FF;margin-bottom:14px;">Jurídico</p>
+    <h1 class="font-display text-white" style="font-size:clamp(36px,5vw,56px);letter-spacing:-0.03em;line-height:1.08;margin-bottom:16px;">Termos de Uso</h1>
+    <p style="font-size:15px;color:rgba(255,255,255,0.5);">Última atualização: 13 de dezembro de 2026</p>
+  </div>
+</section>
+<div style="height:60px;background:linear-gradient(to bottom,#080A1C,#FCFCFF);"></div>
+
+<!-- CONTENT -->
+<main class="max-w-3xl mx-auto px-6 pb-24">
+
+  <nav aria-label="Language" style="display:flex;justify-content:center;margin:-8px 0 32px;">
+    <div class="lang-toggle">
+      <a href="/terms" hreflang="en" lang="en">English</a>
+      <a href="/pt/terms" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português</a>
+    </div>
+  </nav>
+
+  <p style="font-size:15px;color:#4A5068;line-height:1.75;margin-bottom:8px;">Leia estes Termos de Uso ("Termos") com atenção antes de baixar ou usar o aplicativo Remind AI. Eles são um contrato vinculante entre você e a <strong>Blue Sirius Participações Ltda</strong>, a empresa brasileira que desenvolve e opera o Remind AI. Ao baixar, instalar ou usar o Serviço, você concorda com estes Termos e declara ter lido nossa <a href="/pt/privacy">Política de Privacidade</a>.</p>
+
+  <!-- Table of contents -->
+  <div style="background:#F5F7FC;border:1px solid #E6E8F0;border-radius:20px;padding:24px 28px;margin:32px 0;">
+    <p style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.3px;color:#737A8C;margin-bottom:14px;">Sumário</p>
+    <a href="#s1" class="toc-item"><span class="toc-num">1</span> Quem Somos e Definições</a>
+    <a href="#s2" class="toc-item"><span class="toc-num">2</span> Aceitação dos Termos</a>
+    <a href="#s3" class="toc-item"><span class="toc-num">3</span> Elegibilidade e Idade Mínima</a>
+    <a href="#s4" class="toc-item"><span class="toc-num">4</span> Descrição do Serviço</a>
+    <a href="#s5" class="toc-item"><span class="toc-num">5</span> Lembretes, Notificações e Uso Crítico</a>
+    <a href="#s6" class="toc-item"><span class="toc-num">6</span> Recursos de IA</a>
+    <a href="#s7" class="toc-item"><span class="toc-num">7</span> Planos, Limites de Uso e Uso Justo</a>
+    <a href="#s8" class="toc-item"><span class="toc-num">8</span> Assinaturas, Cobrança e Cancelamento</a>
+    <a href="#s9" class="toc-item"><span class="toc-num">9</span> Seus Dados, o iCloud e Nossos Servidores</a>
+    <a href="#s10" class="toc-item"><span class="toc-num">10</span> Informações Sobre Outras Pessoas (Pessoas e Notas)</a>
+    <a href="#s11" class="toc-item"><span class="toc-num">11</span> Uso Aceitável</a>
+    <a href="#s12" class="toc-item"><span class="toc-num">12</span> Propriedade Intelectual e Licença</a>
+    <a href="#s13" class="toc-item"><span class="toc-num">13</span> Sugestões (Feedback)</a>
+    <a href="#s14" class="toc-item"><span class="toc-num">14</span> Serviços de Terceiros</a>
+    <a href="#s15" class="toc-item"><span class="toc-num">15</span> Termos Específicos da Apple</a>
+    <a href="#s16" class="toc-item"><span class="toc-num">16</span> Suspensão e Encerramento</a>
+    <a href="#s17" class="toc-item"><span class="toc-num">17</span> Isenção de Garantias</a>
+    <a href="#s18" class="toc-item"><span class="toc-num">18</span> Limitação de Responsabilidade</a>
+    <a href="#s19" class="toc-item"><span class="toc-num">19</span> Alterações destes Termos</a>
+    <a href="#s20" class="toc-item"><span class="toc-num">20</span> Lei Aplicável e Solução de Conflitos</a>
+    <a href="#s21" class="toc-item"><span class="toc-num">21</span> Disposições Gerais</a>
+    <a href="#s22" class="toc-item"><span class="toc-num">22</span> Contato</a>
+  </div>
+
+  <div class="legal">
+    
+    <h2 id="s1">1. Quem Somos e Definições</h2>
+    <h3>1.1 A Empresa</h3>
+    <p>O Remind AI é desenvolvido e operado pela <strong>BLUE SIRIUS PARTICIPAÇÕES LTDA</strong> ("Empresa", "nós", "nosso"), sociedade empresária limitada registrada no Brasil.</p>
+    <div class="entity-card"><ul style="margin:12px 0;">
+      <li><strong>CNPJ:</strong> 67.257.966/0001-80</li>
+      <li><strong>Endereço da sede:</strong> Rua Funchal, 65, Apto. 1501, Vila Olímpia, São Paulo – SP, CEP 04551-060, Brasil</li>
+      <li><strong>E-mail de suporte:</strong> <a href="mailto:contact@getremindai.app">contact@getremindai.app</a></li>
+      <li><strong>Encarregado pelo Tratamento de Dados Pessoais (DPO):</strong> Daniel Guimarães Mattos — <a href="mailto:contact@getremindai.app">contact@getremindai.app</a> (assunto "LGPD / Privacidade")</li>
+    </ul></div>
+    <h3>1.2 Definições</h3>
+    <ul>
+      <li><strong>Aplicativo</strong> significa o app para iOS "Remind AI", incluindo todos os recursos, conteúdos e atualizações.</li>
+      <li><strong>Dispositivo</strong> significa um dispositivo Apple iOS capaz de executar o Aplicativo.</li>
+      <li><strong>Serviço</strong> significa o Aplicativo e quaisquer softwares, servidores, conteúdos ou recursos relacionados que fornecemos.</li>
+      <li><strong>Assinatura</strong> significa um plano pago que dá acesso ao Serviço, vendido pela Apple App Store.</li>
+      <li><strong>Recursos de IA</strong> significa os recursos que usam um modelo de inteligência artificial para interpretar seu texto ou voz, como a aba Chat.</li>
+      <li><strong>Você</strong> significa a pessoa física que baixa ou usa o Serviço.</li>
+    </ul>
+    
+    <h2 id="s2">2. Aceitação dos Termos</h2>
+    <p>Ao baixar, instalar ou usar o Serviço, você confirma que leu, entendeu e concorda com estes Termos. Se não concordar, não use o Serviço. Se você usar o Serviço em um país cujas leis imperativas lhe garantam direitos adicionais, estes Termos se aplicam apenas na medida permitida por essas leis.</p>
+    
+    <h2 id="s3">3. Elegibilidade e Idade Mínima</h2>
+    <p>Você precisa ter <strong>pelo menos 16 anos</strong> para usar o Serviço. Ao usá-lo, você confirma que cumpre esse requisito. O Serviço não é direcionado a menores de 16 anos, e não coletamos conscientemente dados pessoais de menores de 16 anos. Se soubermos que um usuário tem menos de 16 anos, poderemos suspender o acesso e excluiremos os dados que tivermos sobre ele. Se você acredita que alguém com menos de 16 anos está usando o Serviço, escreva para <a href="mailto:contact@getremindai.app">contact@getremindai.app</a>.</p>
+    
+    <h2 id="s4">4. Descrição do Serviço</h2>
+    <p>O Remind AI é um app de produtividade pessoal para iOS. Ele permite criar, gerenciar e receber notificações de lembretes digitando ou falando de forma natural (Chat) ou usando um formulário manual. Também inclui uma camada privada de relacionamentos pessoais ("Pessoas"), onde você pode vincular lembretes e notas privadas às pessoas que escolher adicionar.</p>
+    <p>O Serviço é <strong>apenas uma ferramenta de organização pessoal</strong>. Não é um dispositivo médico, uma ferramenta de controle de medicamentos, um sistema de segurança ou de alerta de emergência, nem substitui serviços profissionais de qualquer tipo.</p>
+    
+    <h2 id="s5">5. Lembretes, Notificações e Uso Crítico</h2>
+    <div class="callout">
+      <p class="callout-title">⚠ Importante — Leia com atenção</p>
+      <p>O Remind AI é uma ferramenta de conveniência. Os lembretes são entregues como notificações padrão do iOS, e não podemos garantir que um lembrete será entregue, visto ou atendido a tempo. Você continua responsável pelas suas próprias obrigações, tenha ou não criado um lembrete.</p>
+    </div>
+    <p>Como as notificações funcionam, para que você possa confiar nelas de forma adequada:</p>
+    <ul>
+      <li>Os lembretes são agendados <strong>localmente no seu Dispositivo pelo iOS</strong>, com o nível de interrupção padrão. <strong>Modos de Foco, Não Perturbe, Sono, Modo de Pouca Energia, permissões de notificação desativadas ou outras configurações do dispositivo podem silenciá-los ou atrasá-los.</strong></li>
+      <li>O iOS limita quantas notificações um app pode ter agendadas ao mesmo tempo. O Remind AI mantém agendadas as <strong>60 próximas notificações</strong> e atualiza as demais quando você abre o app. Se houver mais do que isso, as posteriores dependem de você abrir o app.</li>
+      <li>Excluir o app, alterar a data ou o fuso horário do Dispositivo, restaurar um backup ou problemas de sincronização do iCloud podem afetar as notificações agendadas.</li>
+    </ul>
+    <p><strong>Não use o Remind AI como único meio de lembrar doses de medicamentos, tratamentos médicos, tarefas de segurança pessoal, prazos legais ou judiciais, ou qualquer outra obrigação crítica.</strong> Os exemplos de lembretes mostrados na apresentação inicial do app são apenas ilustrativos e não significam que o Serviço seja adequado para uso médico ou de medicamentos. Mantenha sempre um registro independente dos compromissos com consequências relevantes.</p>
+    <p>Na medida permitida pela lei aplicável, não somos responsáveis por perdas causadas por um lembrete não entregue ou não visto devido a configurações do dispositivo, comportamento do iOS, conectividade ou outras causas fora do nosso controle razoável, ou pela sua decisão de não agir diante de um lembrete. Isso não limita nenhuma responsabilidade que não possa ser limitada pela lei aplicável (veja a Seção 18).</p>
+    
+    <h2 id="s6">6. Recursos de IA</h2>
+    <h3>6.1 Como funcionam os Recursos de IA</h3>
+    <p>A aba Chat usa um modelo de linguagem de terceiros fornecido pela <strong>Anthropic</strong> para transformar o que você digita ou fala em um lembrete (título, data, horário, recorrência e pessoa vinculada). Antes da sua primeira solicitação no Chat, o app pede sua <strong>permissão explícita</strong> para enviar esses dados à Anthropic. Você pode retirar essa permissão a qualquer momento nos Ajustes do app; nesse caso, a interpretação por IA do Chat é desativada e você pode continuar criando lembretes manualmente.</p>
+    <h3>6.2 O que é enviado</h3>
+    <p>Quando você envia uma mensagem no Chat, os seguintes dados passam <strong>em trânsito</strong> pelo nosso proxy no Cloudflare Workers até a Anthropic: o texto digitado ou a transcrição, feita no próprio dispositivo, do que você falou; os primeiros nomes de até 200 pessoas da sua lista de Pessoas; o nome completo de qualquer pessoa que você mencionar com @; a data, o horário e o fuso horário locais do seu Dispositivo; e o título, data/horário e repetição de um lembrete anterior ao qual sua mensagem possa se referir. Os detalhes estão na Seção 4 da nossa <a href="/pt/privacy">Política de Privacidade</a>.</p>
+    <h3>6.3 A IA pode errar</h3>
+    <p>As respostas da IA são geradas automaticamente e <strong>podem ser imprecisas, incompletas ou interpretar mal o seu pedido</strong> (por exemplo, data, horário, pessoa ou recorrência errados). Você deve <strong>revisar e confirmar todo lembrete</strong> criado pela IA antes de confiar nele. As respostas da IA não constituem aconselhamento profissional, médico, jurídico ou financeiro.</p>
+    <h3>6.4 Mudanças nos modelos e fornecedores de IA</h3>
+    <p>Podemos alterar, atualizar, substituir ou remover os modelos de IA, suas versões e os fornecedores usados pelo Serviço — por exemplo, para melhorar a qualidade, reduzir custos ou cumprir exigências legais ou de segurança. Os recursos podem se comportar de forma diferente após uma mudança. Se fizermos uma mudança relevante em quais fornecedores recebem seus dados ou em como eles são tratados, atualizaremos nossa Política de Privacidade e avisaremos você no app ou nas notas de versão da App Store antes que a mudança entre em vigor, sempre que razoavelmente possível.</p>
+    
+    <h2 id="s7">7. Planos, Limites de Uso e Uso Justo</h2>
+    <h3>7.1 Limites dos planos</h3>
+    <p>O Serviço é oferecido em dois níveis de Assinatura. Os limites atuais são:</p>
+    <ul>
+      <li><strong>Personal Memory:</strong> até <strong>50 lembretes ativos</strong> e até 10 notas privadas por pessoa.</li>
+      <li><strong>Ultra Memory:</strong> até <strong>400 lembretes ativos</strong> e notas privadas ilimitadas por pessoa.</li>
+    </ul>
+    <p>Lembretes concluídos ou excluídos não contam para o limite de lembretes ativos. Os detalhes atuais de cada plano são exibidos no app antes da assinatura. Não reduziremos os limites de um plano já pago durante o período de cobrança em curso.</p>
+    <h3>7.2 Uso justo dos Recursos de IA</h3>
+    <p>Cada uso dos Recursos de IA tem um custo real, por isso eles são oferecidos sujeitos a uso justo. <strong>Atualmente, cada Dispositivo pode fazer até 50 solicitações de IA no Chat por dia (UTC)</strong>, em qualquer plano. Para proteger o Serviço para todos, podemos <strong>ajustar esses limites, introduzir limites mensais de solicitações de IA por plano,</strong> e <strong>aplicar limites diários ou mensais de solicitações de IA por Dispositivo ou conta, limitar ou reduzir temporariamente a taxa de solicitações e bloquear uso automatizado, por scripts, abusivo ou excepcionalmente intenso</strong>. Quando um limite for atingido, o app avisará, e você ainda poderá criar e gerenciar lembretes manualmente. Os limites podem variar por plano e mudar com o tempo; reduções relevantes serão comunicadas com antecedência no app ou nas notas de versão da App Store.</p>
+    
+    <h2 id="s8">8. Assinaturas, Cobrança e Cancelamento</h2>
+    <ul>
+      <li>O acesso ao Serviço exige uma Assinatura paga, mensal ou anual, vendida <strong>exclusivamente pela Apple App Store</strong>. O pagamento é <strong>cobrado na sua conta Apple ID</strong> quando você confirma a compra (ou quando termina o período de teste gratuito).</li>
+      <li>Pode ser oferecido um <strong>teste gratuito de 3 dias</strong>. Se você não cancelar pelo menos 24 horas antes do fim do teste, a Assinatura começa e a cobrança é feita automaticamente.</li>
+      <li>As Assinaturas <strong>renovam-se automaticamente</strong> pelo mesmo período e preço, salvo se canceladas <strong>pelo menos 24 horas antes do fim do período atual</strong>. A renovação é cobrada no seu Apple ID nas 24 horas anteriores ao fim do período.</li>
+      <li><strong>Para gerenciar ou cancelar:</strong> no iPhone, abra <strong>Ajustes → [seu nome] → Assinaturas</strong>, selecione Remind AI e toque em Cancelar Assinatura. Veja o guia da Apple: <a href="https://support.apple.com/pt-br/118428" target="_blank" rel="noopener noreferrer">Cancelar uma assinatura da Apple</a>. Excluir o app não cancela a Assinatura.</li>
+      <li>Reembolsos são tratados pela Apple, conforme as políticas da Apple; solicite em <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a>. Isso não limita nenhum direito de arrependimento ou reembolso que você tenha pela legislação de defesa do consumidor (por exemplo, o Código de Defesa do Consumidor).</li>
+      <li>Podemos alterar os preços das Assinaturas para períodos futuros. A Apple avisará sobre aumentos de preço conforme suas regras, e você poderá cancelar antes que o novo preço seja aplicado.</li>
+    </ul>
+    
+    <h2 id="s9">9. Seus Dados, o iCloud e Nossos Servidores</h2>
+    <p><strong>Onde ficam seus conteúdos.</strong> Seus lembretes, pessoas e notas privadas ficam armazenados na <strong>sua própria conta do iCloud</strong>, no banco de dados privado do CloudKit da Apple. Não temos como acessar, ler, restaurar ou fazer backup desses dados.</p>
+    <p><strong>Se o iCloud não estiver disponível.</strong> Se o iCloud ou o CloudKit não estiver disponível no seu Dispositivo (por exemplo, se você não estiver conectado ao iCloud), o app armazena seus dados <strong>somente no próprio Dispositivo</strong>. No caso raro de o armazenamento local também falhar, o app mantém os dados <strong>apenas na memória</strong> durante aquela sessão, e eles serão perdidos quando o app for fechado. Dados armazenados localmente não são sincronizados, não têm backup feito por nós e <strong>são apagados se você desinstalar o app ou redefinir o Dispositivo</strong>.</p>
+    <p><strong>O que passa pelos nossos servidores.</strong> <strong>Não armazenamos o conteúdo dos seus lembretes, sua lista de Pessoas ou suas notas em nossos servidores.</strong> Para fornecer os Recursos de IA, os dados listados na Seção 6.2 passam <strong>em trânsito</strong> pelo nosso proxy no Cloudflare Workers até a Anthropic, exclusivamente para interpretar o seu pedido. Nosso proxy não armazena esse conteúdo nem o registra em nossos logs. Mantemos registros técnicos limitados e pseudonimizados (uma chave de dispositivo do App Attest, contadores de solicitações e de uso diário, e dados de rede tratados pela Cloudflare) para proteger o Serviço e prevenir abusos, conforme descrito na nossa <a href="/pt/privacy">Política de Privacidade</a>. Os registros de autenticação do dispositivo expiram automaticamente após 90 dias de inatividade.</p>
+    <p>Não conseguimos recuperar dados perdidos por problemas na conta do iCloud, perda do dispositivo, exclusão ou pelo armazenamento apenas local descrito acima.</p>
+    
+    <h2 id="s10">10. Informações Sobre Outras Pessoas (Pessoas e Notas)</h2>
+    <p>O recurso Pessoas permite guardar nomes e notas privadas sobre outras pessoas que não são usuárias do Remind AI. Você é responsável por essas informações. Em especial:</p>
+    <ul>
+      <li>Você deve ter uma <strong>base legal e, quando exigido, o consentimento da pessoa</strong> para registrar informações sobre ela, e deve usá-las apenas para fins pessoais e não comerciais.</li>
+      <li><strong>Não insira informações sensíveis desnecessárias sobre outras pessoas</strong>, como dados de saúde, convicção religiosa ou opinião política, vida sexual, origem racial ou étnica, dados biométricos ou financeiros, ou informações sobre crianças.</li>
+      <li>Não use o Serviço para assediar, perseguir, traçar perfis ou prejudicar ninguém.</li>
+    </ul>
+    <p>Suas notas privadas ficam na sua própria conta do iCloud e, quanto ao seu uso pessoal, em geral se enquadram na exceção de uso particular do art. 4º, I, da Lei Geral de Proteção de Dados (Lei 13.709/2018, "LGPD"). Quando você usa o Chat, a Blue Sirius trata os primeiros nomes dos contatos (e qualquer nome completo mencionado com @) <strong>apenas em trânsito, por sua instrução e exclusivamente para interpretar o seu lembrete</strong>, conforme descrito na Política de Privacidade.</p>
+    
+    <h2 id="s11">11. Uso Aceitável</h2>
+    <p>Você concorda em não:</p>
+    <ul>
+      <li>violar qualquer lei aplicável ou direitos de terceiros;</li>
+      <li>fazer engenharia reversa, descompilar ou tentar extrair o código-fonte do Aplicativo ou do nosso proxy, salvo quando a lei expressamente permitir;</li>
+      <li>contornar, desativar ou interferir em qualquer mecanismo de segurança, App Attest, limitação de uso ou controle de acesso;</li>
+      <li>tentar <strong>injeção de prompt (prompt injection), jailbreak</strong> ou manipular de outra forma os Recursos de IA para produzir conteúdo ou comportamento diferente da interpretação dos seus lembretes, ou para extrair nossos prompts de sistema, chaves ou configurações;</li>
+      <li>usar o Serviço para gerar conteúdo ilícito, nocivo ou abusivo;</li>
+      <li>acessar o Serviço por bots, scripts ou outros meios automatizados, ou enviar solicitações que não venham do Aplicativo genuíno;</li>
+      <li>revender, sublicenciar ou explorar comercialmente o acesso ao Serviço; ou</li>
+      <li>usar o Serviço para assediar, perseguir ou prejudicar qualquer pessoa.</li>
+    </ul>
+    <p>Podemos suspender ou limitar o acesso aos Recursos de IA ou ao Serviço se acreditarmos razoavelmente que você está violando esta Seção.</p>
+    
+    <h2 id="s12">12. Propriedade Intelectual e Licença</h2>
+    <p>Todos os direitos sobre o Serviço — incluindo código, design, gráficos, ativos de marca e conteúdos criados por nós — pertencem à Empresa ou a seus licenciantes. Sujeito a estes Termos, concedemos a você uma <strong>licença pessoal, limitada, não exclusiva, intransferível e revogável</strong> para usar o Aplicativo em Dispositivos da marca Apple que você possua ou controle, conforme as Regras de Uso dos Termos e Condições dos Serviços de Mídia da Apple. Você mantém todos os direitos sobre o conteúdo que cria no app.</p>
+    
+    <h2 id="s13">13. Sugestões (Feedback)</h2>
+    <p>Se você nos enviar sugestões, ideias ou comentários sobre o Serviço, concede-nos uma licença gratuita, mundial, perpétua e irrevogável para usá-los para qualquer finalidade, sem obrigação para com você. Não somos obrigados a usar nenhuma sugestão. Isso não transfere a titularidade dos seus lembretes, notas ou outros conteúdos pessoais.</p>
+    
+    <h2 id="s14">14. Serviços de Terceiros</h2>
+    <p>O Serviço depende dos seguintes fornecedores terceiros:</p>
+    <ul>
+      <li><strong>Apple</strong> — distribuição e cobrança pela App Store, armazenamento privado no iCloud/CloudKit, verificação de dispositivo pelo App Attest, reconhecimento de fala no dispositivo e serviços de notificação.</li>
+      <li><strong>Anthropic, PBC</strong> — o modelo de IA (Claude) que interpreta as mensagens do Chat, sob os <a href="https://www.anthropic.com/legal/commercial-terms" target="_blank" rel="noopener noreferrer">Termos Comerciais</a> e o <a href="https://www.anthropic.com/legal/data-processing-addendum" target="_blank" rel="noopener noreferrer">Adendo de Tratamento de Dados (DPA)</a> da Anthropic. A Anthropic <strong>não usa dados da API para treinar seus modelos</strong> e retém as entradas e saídas da API por <strong>até 30 dias</strong>, ou por mais tempo se uma solicitação for sinalizada por violação da política de uso ou se a retenção for exigida por lei (<a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data" target="_blank" rel="noopener noreferrer">detalhes de retenção da Anthropic</a>).</li>
+      <li><strong>Cloudflare, Inc.</strong> — o Cloudflare Workers hospeda nosso proxy, que encaminha com segurança as solicitações de IA e armazena registros pseudonimizados de autenticação de dispositivos.</li>
+      <li><strong>RevenueCat, Inc.</strong> — valida compras na App Store e gerencia o status das Assinaturas.</li>
+    </ul>
+    <p>Escolhemos fornecedores contratualmente obrigados (por meio de acordos de tratamento de dados) a proteger os dados pessoais com nível de proteção igual ou superior ao descrito na nossa Política de Privacidade. O uso dos serviços da Apple também é regido pelos termos da própria Apple. Não somos responsáveis por indisponibilidades de serviços de terceiros fora do nosso controle razoável.</p>
+    
+    <h2 id="s15">15. Termos Específicos da Apple</h2>
+    <p>Estes Termos são celebrados apenas entre você e a Empresa, <strong>e não com a Apple Inc.</strong> ("Apple"). A Empresa, e não a Apple, é a única responsável pelo Aplicativo e seu conteúdo. Além disso:</p>
+    <ul>
+      <li><strong>Licença:</strong> sua licença limita-se ao uso do Aplicativo em produtos da marca Apple que você possua ou controle, conforme as Regras de Uso da App Store.</li>
+      <li><strong>Manutenção e suporte:</strong> apenas a Empresa é responsável pela manutenção e pelo suporte. <strong>A Apple não tem nenhuma obrigação de fornecer serviços de manutenção ou suporte</strong> para o Aplicativo.</li>
+      <li><strong>Garantia:</strong> na medida em que alguma garantia se aplique, a Empresa é responsável por ela. Se o Aplicativo não estiver em conformidade com uma garantia aplicável, você pode notificar a Apple, que reembolsará o preço de compra do Aplicativo (se houver). Na máxima extensão permitida por lei, <strong>a Apple não tem nenhuma outra obrigação de garantia</strong> em relação ao Aplicativo.</li>
+      <li><strong>Reclamações sobre o produto:</strong> a Empresa, e não a Apple, é responsável por atender reclamações suas ou de terceiros relativas ao Aplicativo, incluindo responsabilidade pelo produto, descumprimento de requisitos legais ou regulatórios e reclamações de defesa do consumidor, privacidade ou similares.</li>
+      <li><strong>Propriedade intelectual:</strong> se um terceiro alegar que o Aplicativo ou o seu uso dele viola direitos de propriedade intelectual, a Empresa, e não a Apple, é responsável por investigar, defender, negociar e resolver essa reclamação.</li>
+      <li><strong>Conformidade legal:</strong> você declara que não está localizado em país sujeito a embargo do Governo dos EUA ou designado como "apoiador do terrorismo", e que não consta em nenhuma lista do Governo dos EUA de partes proibidas ou restritas.</li>
+      <li><strong>Terceiro beneficiário:</strong> a Apple e suas subsidiárias são terceiras beneficiárias destes Termos e, após o seu aceite, poderão exigi-los de você.</li>
+    </ul>
+    
+    <h2 id="s16">16. Suspensão e Encerramento</h2>
+    <p>Você pode parar de usar o Serviço a qualquer momento e cancelar sua Assinatura conforme a Seção 8. Podemos suspender ou encerrar seu acesso se você violar gravemente estes Termos, se a lei exigir, ou para proteger o Serviço, outros usuários ou terceiros. Sempre que razoavelmente possível e lícito, informaremos o motivo. As Seções que por natureza devam sobreviver ao encerramento (incluindo as Seções 12, 13, 17, 18 e 20) continuam em vigor.</p>
+    
+    <h2 id="s17">17. Isenção de Garantias</h2>
+    <p>Na medida permitida pela lei aplicável, o Serviço é fornecido <strong>"no estado em que se encontra" e "conforme disponível"</strong>. Não garantimos que o Serviço será ininterrupto ou livre de erros, que as notificações serão sempre entregues no horário, nem que as respostas da IA serão precisas ou completas.</p>
+    <p><strong>Nada nestes Termos exclui ou limita qualquer garantia ou direito que não possa ser excluído pela lei aplicável, incluindo os direitos irrenunciáveis do consumidor previstos no Código de Defesa do Consumidor (Lei 8.078/1990, "CDC") ou nas leis de defesa do consumidor do seu país de residência.</strong></p>
+    
+    <h2 id="s18">18. Limitação de Responsabilidade</h2>
+    <p>Na medida permitida pela lei aplicável, a Empresa não responde por danos indiretos, incidentais, especiais ou consequenciais, nem por lucros cessantes, perda de dados ou de reputação, decorrentes do uso ou da impossibilidade de uso do Serviço, incluindo perdas causadas por um lembrete perdido em razão dos fatores descritos na Seção 5 ou por respostas da IA que você não revisou. Na medida permitida pela lei aplicável, nossa responsabilidade total por qualquer reclamação relativa ao Serviço limita-se ao valor que você pagou pelo Serviço nos 12 meses anteriores ao evento que deu origem à reclamação.</p>
+    <p><strong>Nada nestes Termos exclui ou limita responsabilidade que não possa ser excluída ou limitada pela lei aplicável, incluindo responsabilidade por fraude, culpa grave, dolo, morte ou lesão corporal causada por negligência, ou direitos irrenunciáveis de proteção ao consumidor (inclusive nos termos do art. 51, I, do CDC).</strong> Em jurisdições que não admitem certas limitações, essas limitações não se aplicam a você.</p>
+    
+    <h2 id="s19">19. Alterações destes Termos</h2>
+    <p>Podemos atualizar estes Termos para refletir mudanças no Serviço, na legislação ou em nossos fornecedores. Atualizaremos a data de "Última atualização" e, em caso de mudanças relevantes, avisaremos você no app ou nas notas de versão da App Store <strong>com pelo menos 15 dias de antecedência</strong>, salvo se uma mudança mais rápida for exigida por lei ou por razões de segurança. Se não concordar com os Termos atualizados, você pode parar de usar o Serviço e cancelar a Assinatura antes que entrem em vigor.</p>
+    
+    <h2 id="s20">20. Lei Aplicável e Solução de Conflitos</h2>
+    <ul>
+      <li>Estes Termos são regidos pelas <strong>leis da República Federativa do Brasil</strong>, incluindo o CDC, o Marco Civil da Internet (Lei 12.965/2014) e a LGPD.</li>
+      <li>Se você for consumidor, poderá propor qualquer ação no <strong>foro do seu domicílio</strong> (art. 101, I, do CDC; art. 8º do Marco Civil da Internet). Nos demais casos, fica eleito o foro da Comarca de São Paulo – SP, Brasil.</li>
+      <li>Se você residir fora do Brasil, também mantém a proteção das leis imperativas de defesa do consumidor do seu país de residência e pode propor ações nos tribunais em que a lei permitir.</li>
+      <li><strong>Não há arbitragem obrigatória nem renúncia a ações coletivas.</strong> Recomendamos que você nos contate primeiro em <a href="mailto:contact@getremindai.app">contact@getremindai.app</a> para tentarmos resolver a questão de forma amigável; consumidores no Brasil também podem usar a plataforma pública <a href="https://www.consumidor.gov.br" target="_blank" rel="noopener noreferrer">consumidor.gov.br</a> ou o Procon local. Nada aqui impede você de recorrer ao Judiciário ou a um órgão de defesa do consumidor.</li>
+    </ul>
+    
+    <h2 id="s21">21. Disposições Gerais</h2>
+    <ul>
+      <li><strong>Acordo integral:</strong> estes Termos, junto com a Política de Privacidade, constituem o acordo integral entre você e a Empresa sobre o Serviço e substituem quaisquer termos anteriores.</li>
+      <li><strong>Independência das cláusulas:</strong> se alguma disposição for considerada inválida ou inexequível, ela será limitada ao mínimo necessário e as demais permanecerão em pleno vigor.</li>
+      <li><strong>Cessão:</strong> você não pode transferir seus direitos sob estes Termos sem nosso consentimento. Podemos transferir estes Termos em caso de fusão, aquisição, reorganização societária ou venda de ativos, desde que seus direitos não sejam reduzidos.</li>
+      <li><strong>Tolerância:</strong> deixar de exigir uma disposição não implica renúncia ao direito de exigi-la depois.</li>
+      <li><strong>Idioma:</strong> estes Termos estão disponíveis em inglês e português. Em caso de conflito, se você for consumidor residente no Brasil, prevalece a versão em português.</li>
+    </ul>
+    
+    <h2 id="s22">22. Contato</h2>
+    <p><strong>BLUE SIRIUS PARTICIPAÇÕES LTDA</strong> — CNPJ 67.257.966/0001-80<br>
+      Rua Funchal, 65, Apto. 1501, Vila Olímpia, São Paulo – SP, CEP 04551-060, Brasil<br>
+      Suporte: <a href="mailto:contact@getremindai.app">contact@getremindai.app</a><br>
+      Encarregado (DPO): Daniel Guimarães Mattos — <a href="mailto:contact@getremindai.app">contact@getremindai.app</a></p>
+
+  </div>
+
+  <!-- Back link -->
+  <div style="margin-top:48px;padding-top:32px;border-top:1px solid #E6E8F0;">
+    <a href="/" style="display:inline-flex;align-items:center;gap:8px;color:#5963F2;font-size:14px;font-weight:600;text-decoration:none;">
+      ← Voltar ao Remind AI
+    </a>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer style="background:#05060F;border-top:1px solid rgba(255,255,255,0.05);">
+  <div class="max-w-6xl mx-auto px-6 py-12">
+    <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <img src="/brand_assets/Remind%20AI%20logo.png" alt="Remind AI" style="width:30px;height:30px;border-radius:8px;opacity:0.75;">
+        <span style="font-size:14px;font-weight:600;color:rgba(255,255,255,0.5);">Remind AI</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:32px;">
+        <a href="/pt/privacy" class="footer-link">Política de Privacidade</a>
+        <a href="/pt/terms" class="footer-link" style="color:rgba(255,255,255,0.65);" aria-current="page">Termos de Uso</a>
+        <a href="/company" class="footer-link">Empresa</a>
+        <a href="#" class="footer-link">App Store</a>
+      </div>
+      <span style="font-size:13px;color:rgba(255,255,255,0.2);">© 2026 Blue Sirius Participações Ltda · CNPJ 67.257.966/0001-80 · iOS 17+</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

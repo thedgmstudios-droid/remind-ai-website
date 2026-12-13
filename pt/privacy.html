@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade — Remind AI</title>
+  <meta name="description" content="Política de Privacidade do Remind AI, operado pela Blue Sirius Participações Ltda.">
+  <link rel="canonical" href="https://getremindai.app/pt/privacy">
+  <link rel="alternate" hreflang="en" href="https://getremindai.app/privacy">
+  <link rel="alternate" hreflang="pt-BR" href="https://getremindai.app/pt/privacy">
+  <link rel="alternate" hreflang="x-default" href="https://getremindai.app/privacy">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Instrument Serif"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --accent: #5963F2;
+      --accent-soft: #EBEDFF;
+      --bg: #FCFCFF;
+      --surface: #F5F7FC;
+      --border: #E6E8F0;
+      --text: #1A1C2B;
+      --muted: #737A8C;
+    }
+
+    body { background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+
+    .hero-bg {
+      background: #080A1C;
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% 0%, rgba(89,99,242,0.4) 0%, transparent 65%),
+        radial-gradient(ellipse 40% 40% at 90% 50%, rgba(89,99,242,0.1) 0%, transparent 55%);
+    }
+
+    .nav-link { color: rgba(255,255,255,0.6); font-size: 15px; font-weight: 500; text-decoration: none; transition: color 0.15s; }
+    .nav-link:hover { color: white; }
+
+    .appstore-btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: white; color: #1A1C2B; padding: 10px 18px;
+      border-radius: 12px; font-weight: 600; font-size: 14px; text-decoration: none;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+      transition: transform 0.2s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.2s ease;
+    }
+    .appstore-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.2); }
+
+    .footer-link { font-size: 14px; color: rgba(255,255,255,0.35); text-decoration: none; transition: color 0.15s; }
+    .footer-link:hover { color: rgba(255,255,255,0.75); }
+
+    /* Legal prose */
+    .legal h2 {
+      font-size: 18px; font-weight: 700; color: var(--text);
+      margin-top: 48px; margin-bottom: 12px; padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .legal h3 {
+      font-size: 15px; font-weight: 600; color: var(--text);
+      margin-top: 24px; margin-bottom: 8px;
+    }
+    .legal p {
+      font-size: 15px; color: #4A5068; line-height: 1.75;
+      margin-bottom: 14px;
+    }
+    .legal ul {
+      margin-bottom: 14px; padding-left: 20px;
+    }
+    .legal ul li {
+      font-size: 15px; color: #4A5068; line-height: 1.75;
+      margin-bottom: 6px; list-style: disc;
+    }
+    .legal strong { color: var(--text); font-weight: 600; }
+    .legal a { color: var(--accent); text-decoration: none; }
+    .legal a:hover { text-decoration: underline; }
+
+    /* Data type cards */
+    .data-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .data-icon {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: var(--accent-soft);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px; flex-shrink: 0;
+    }
+    .data-card-title { font-size: 14px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+    .data-card-desc { font-size: 13px; color: var(--muted); line-height: 1.55; }
+
+    /* Highlight box */
+    .highlight-box {
+      background: #EDFBF3;
+      border: 1.5px solid #33B373;
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin: 24px 0;
+    }
+    .highlight-box p { color: #1A4A35; margin-bottom: 0; font-size: 15px; line-height: 1.7; }
+    .highlight-title { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #1E8A57; margin-bottom: 8px; }
+
+    .highlight-box ul { margin-bottom: 0; }
+    .highlight-box ul li { color: #1A4A35; }
+    .highlight-box strong { color: #123A28; }
+
+    /* Provider table */
+    .table-wrap { overflow-x: auto; margin-bottom: 14px; border: 1px solid var(--border); border-radius: 16px; background: white; }
+    .legal table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 520px; }
+    .legal th { text-align: left; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: var(--muted); background: var(--surface); padding: 12px 16px; border-bottom: 1px solid var(--border); }
+    .legal td { color: #4A5068; line-height: 1.6; padding: 12px 16px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .legal tr:last-child td { border-bottom: none; }
+
+    /* TOC */
+    .toc-item {
+      display: flex; align-items: center; gap: 10px;
+      padding: 9px 0; border-bottom: 1px solid var(--border);
+      text-decoration: none; color: #4A5068; font-size: 14px;
+      transition: color 0.15s;
+    }
+    .toc-item:last-child { border-bottom: none; }
+    .toc-item:hover { color: var(--accent); }
+    .toc-num { font-size: 12px; font-weight: 700; color: var(--accent); min-width: 22px; }
+  
+    /* Highlighted callout box */
+    .callout {
+      background: #FFF8ED;
+      border: 1.5px solid #FFD080;
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin: 24px 0;
+    }
+    .callout p { color: #5A4010; margin-bottom: 0; }
+    .callout-title { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #B37800; margin-bottom: 8px; }
+
+    .limit-box {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin: 24px 0;
+    }
+    .limit-box p { color: var(--muted); margin-bottom: 0; }
+    .legal code { font-size: 13px; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 1px 6px; }
+    .entity-card { background: white; border: 1px solid var(--border); border-radius: 16px; padding: 4px 24px; margin: 8px 0 18px; }
+    .lang-toggle { display: inline-flex; gap: 4px; padding: 4px; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; }
+    .lang-toggle a { font-size: 13px; font-weight: 600; color: var(--muted); text-decoration: none; padding: 6px 14px; border-radius: 999px; transition: color 0.15s, background-color 0.15s; }
+    .lang-toggle a:hover { color: var(--accent); }
+    .lang-toggle a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .lang-toggle a[aria-current="page"] { background: white; color: var(--text); box-shadow: 0 1px 4px rgba(26,28,43,0.08); }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="hero-bg sticky top-0 z-50" style="border-bottom:1px solid rgba(255,255,255,0.06);">
+  <div class="max-w-6xl mx-auto px-6 h-[62px] flex items-center justify-between">
+    <a href="/" style="display:flex;align-items:center;gap:10px;text-decoration:none;">
+      <img src="/brand_assets/Remind%20AI%20logo.png" alt="Remind AI" style="width:34px;height:34px;border-radius:9px;">
+      <span style="font-size:17px;font-weight:600;color:white;">Remind AI</span>
+    </a>
+    <div class="hidden md:flex items-center gap-8">
+      <a href="/#features" class="nav-link">Recursos</a>
+      <a href="/#pricing" class="nav-link">Preços</a>
+    </div>
+    <a href="#" class="appstore-btn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+      Baixar
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero-bg" style="padding:64px 24px 72px;">
+  <div class="max-w-3xl mx-auto text-center">
+    <p style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.6px;color:#9BA3FF;margin-bottom:14px;">Jurídico</p>
+    <h1 class="font-display text-white" style="font-size:clamp(36px,5vw,56px);letter-spacing:-0.03em;line-height:1.08;margin-bottom:16px;">Política de Privacidade</h1>
+    <p style="font-size:15px;color:rgba(255,255,255,0.5);">Última atualização: 13 de dezembro de 2026</p>
+  </div>
+</section>
+<div style="height:60px;background:linear-gradient(to bottom,#080A1C,#FCFCFF);"></div>
+
+<!-- CONTENT -->
+<main class="max-w-3xl mx-auto px-6 pb-24">
+
+  <nav aria-label="Language" style="display:flex;justify-content:center;margin:-8px 0 32px;">
+    <div class="lang-toggle">
+      <a href="/privacy" hreflang="en" lang="en">English</a>
+      <a href="/pt/privacy" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português</a>
+    </div>
+  </nav>
+
+  
+
+  <!-- Table of contents -->
+  <div style="background:#F5F7FC;border:1px solid #E6E8F0;border-radius:20px;padding:24px 28px;margin:32px 0;">
+    <p style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.3px;color:#737A8C;margin-bottom:14px;">Sumário</p>
+    <a href="#s1" class="toc-item"><span class="toc-num">1</span> Quem Somos</a>
+    <a href="#s2" class="toc-item"><span class="toc-num">2</span> Resumo</a>
+    <a href="#s3" class="toc-item"><span class="toc-num">3</span> Informações Armazenadas no Seu iCloud ou no Seu Dispositivo</a>
+    <a href="#s4" class="toc-item"><span class="toc-num">4</span> Informações Enviadas Quando Você Usa o Chat (Processamento por IA)</a>
+    <a href="#s5" class="toc-item"><span class="toc-num">5</span> Autenticação do Dispositivo e Prevenção de Abusos</a>
+    <a href="#s6" class="toc-item"><span class="toc-num">6</span> Entrada por Voz</a>
+    <a href="#s7" class="toc-item"><span class="toc-num">7</span> Adicionar Pessoas dos Contatos do iPhone</a>
+    <a href="#s8" class="toc-item"><span class="toc-num">8</span> Assinaturas e Pagamentos</a>
+    <a href="#s9" class="toc-item"><span class="toc-num">9</span> Notificações</a>
+    <a href="#s10" class="toc-item"><span class="toc-num">10</span> Informações Sobre Outras Pessoas</a>
+    <a href="#s11" class="toc-item"><span class="toc-num">11</span> Por Que Tratamos Seus Dados (Bases Legais)</a>
+    <a href="#s12" class="toc-item"><span class="toc-num">12</span> Prestadores de Serviço</a>
+    <a href="#s13" class="toc-item"><span class="toc-num">13</span> Transferências Internacionais</a>
+    <a href="#s14" class="toc-item"><span class="toc-num">14</span> Por Quanto Tempo Mantemos os Dados</a>
+    <a href="#s15" class="toc-item"><span class="toc-num">15</span> Retirada do Consentimento e Exclusão dos Seus Dados</a>
+    <a href="#s16" class="toc-item"><span class="toc-num">16</span> Seus Direitos</a>
+    <a href="#s17" class="toc-item"><span class="toc-num">17</span> Segurança</a>
+    <a href="#s18" class="toc-item"><span class="toc-num">18</span> Idade Mínima</a>
+    <a href="#s19" class="toc-item"><span class="toc-num">19</span> Alterações desta Política</a>
+    <a href="#s20" class="toc-item"><span class="toc-num">20</span> Fale Conosco</a>
+  </div>
+
+  <div class="legal">
+    
+    <h2 id="s1">1. Quem Somos</h2>
+    <p>O Remind AI é um app de produtividade pessoal para iOS operado pela <strong>BLUE SIRIUS PARTICIPAÇÕES LTDA</strong> ("nós", "nosso"), empresa registrada no Brasil. Somos a <strong>controladora</strong> dos dados pessoais descritos nesta política.</p>
+    <div class="entity-card"><ul style="margin:12px 0;">
+      <li><strong>CNPJ:</strong> 67.257.966/0001-80</li>
+      <li><strong>Endereço da sede:</strong> Rua Funchal, 65, Apto. 1501, Vila Olímpia, São Paulo – SP, CEP 04551-060, Brasil</li>
+      <li><strong>Contato:</strong> <a href="mailto:contact@getremindai.app">contact@getremindai.app</a></li>
+      <li><strong>Encarregado pelo Tratamento de Dados Pessoais (DPO, art. 41 da LGPD):</strong> Daniel Guimarães Mattos — <a href="mailto:contact@getremindai.app">contact@getremindai.app</a> (assunto "LGPD / Privacidade")</li>
+    </ul></div>
+    <p>Esta política explica quais informações o app trata, por quê, quem as recebe, por quanto tempo são mantidas e quais são os seus direitos. Ela deve ser lida em conjunto com os nossos <a href="/pt/terms">Termos de Uso</a>.</p>
+    
+    <h2 id="s2">2. Resumo</h2>
+    <ul>
+      <li>Seus lembretes, pessoas e notas ficam armazenados na <strong>sua própria conta do iCloud</strong> (ou apenas no seu dispositivo, se o iCloud não estiver disponível). Nós não temos acesso a eles.</li>
+      <li>Quando você usa a aba <strong>Chat</strong>, e somente depois de dar permissão no app, o que você digita ou fala é enviado pelo nosso proxy à <strong>Anthropic</strong> (a empresa por trás do Claude) para ser transformado em um lembrete, junto com os <strong>primeiros nomes das pessoas</strong> da sua lista de Pessoas. Nosso proxy não armazena nem registra esse conteúdo. A Anthropic não o usa para treinar modelos e o apaga em até 30 dias (salvo se sinalizado por abuso).</li>
+      <li>Mantemos um <strong>identificador pseudonimizado do dispositivo</strong> para proteger o serviço de IA contra abusos. Ele não está vinculado ao seu nome, e-mail ou Apple ID e é apagado automaticamente após 90 dias de inatividade.</li>
+      <li>A <strong>Apple</strong> processa os pagamentos. O <strong>RevenueCat</strong> nos ajuda a gerenciar as assinaturas.</li>
+      <li>Não vendemos seus dados, não exibimos anúncios e não criamos perfis publicitários.</li>
+    </ul>
+    
+    <h2 id="s3">3. Informações Armazenadas no Seu iCloud ou no Seu Dispositivo</h2>
+    <p>Seus lembretes, as pessoas que você adiciona e suas notas privadas ficam armazenados na sua conta pessoal do iCloud, no <strong>banco de dados privado do CloudKit</strong> da Apple.</p>
+    <ul>
+      <li>Esses dados ficam na infraestrutura da Apple, e não em servidores operados por nós.</li>
+      <li>Não temos acesso a eles e não podemos lê-los, restaurá-los ou fazer backup.</li>
+      <li>Eles são sincronizados entre seus dispositivos Apple conectados à mesma conta do iCloud e protegidos pela segurança do iCloud.</li>
+    </ul>
+    <p><strong>Alternativa quando o iCloud não está disponível.</strong> Se o iCloud ou o CloudKit não puder ser usado no seu dispositivo (por exemplo, se você não estiver conectado ao iCloud), o app armazena seus dados <strong>somente no próprio dispositivo</strong>. Se o armazenamento local também falhar, os dados são mantidos <strong>apenas na memória</strong> durante aquela sessão e são perdidos quando o app é fechado. Dados armazenados localmente não são sincronizados e <strong>são apagados se você desinstalar o app ou redefinir o dispositivo</strong>.</p>
+    <p><strong>Conversa do Chat.</strong> A conversa exibida no Chat fica apenas na memória do seu dispositivo. Ela é apagada quando o app é fechado ou quando você toca em <strong>Limpar chat</strong> nos Ajustes, e nunca é armazenada em nossos servidores.</p>
+    <p>O serviço de notificações push da Apple pode enviar sinais silenciosos ao seu dispositivo para manter os dados do iCloud sincronizados. Esses sinais não contêm o conteúdo dos lembretes.</p>
+    
+    <h2 id="s4">4. Informações Enviadas Quando Você Usa o Chat (Processamento por IA)</h2>
+    <p><strong>Primeiro, a sua permissão.</strong> Antes da sua primeira solicitação no Chat, o app explica o que será compartilhado e pede sua <strong>permissão explícita</strong> para enviar esses dados à Anthropic. Se você recusar, ou depois <strong>retirar a permissão nos Ajustes do app</strong>, nada é enviado à Anthropic e você pode continuar criando lembretes manualmente.</p>
+    <p>Quando você envia uma mensagem no Chat, o app envia os seguintes dados ao nosso proxy (um Cloudflare Worker), que os encaminha à <strong>API Claude da Anthropic</strong> para serem interpretados como um lembrete:</p>
+    <ul>
+      <li><strong>O texto que você digitou</strong>, ou a transcrição do que você falou (veja a Seção 6).</li>
+      <li><strong>Os primeiros nomes das pessoas da sua lista de Pessoas</strong> (até 200), para que a IA identifique a quem o lembrete se refere — por exemplo, vincular "ligar para a Ana" à pessoa certa. Sobrenomes, rótulos de relacionamento e notas não são enviados.</li>
+      <li><strong>O nome completo de qualquer pessoa que você mencionar com @</strong> na mensagem.</li>
+      <li><strong>O título, a data/horário e a repetição de um lembrete anterior</strong> ao qual sua mensagem possa se referir: o lembrete ao qual você respondeu ou, na falta dele, o último criado ou editado no Chat. Isso permite entender continuações como "muda para 14h". As notas e a pessoa vinculada a ele não são enviadas.</li>
+      <li><strong>A data, o horário e o fuso horário locais do seu dispositivo</strong>, para que expressões como "amanhã às 19h" sejam interpretadas corretamente.</li>
+      <li>Um <strong>indicador técnico</strong> ativado quando o texto parece uma tentativa de manipular a IA, usado para aplicar um processamento mais rigoroso.</li>
+    </ul>
+    <p>O lembrete interpretado é devolvido ao seu dispositivo e salvo no seu iCloud (ou localmente, veja a Seção 3).</p>
+    <p><strong>O que fazemos com esses dados:</strong> eles passam pelo nosso proxy <strong>apenas em trânsito</strong>. Nosso proxy <strong>não armazena</strong> o conteúdo das suas mensagens nem os nomes enviados com elas, e <strong>não os registra em nossos logs</strong>.</p>
+    <p><strong>O que a Anthropic faz com esses dados:</strong> a Anthropic os trata como nossa prestadora de serviço (operadora), apenas para devolver o lembrete interpretado, sob seus <a href="https://www.anthropic.com/legal/commercial-terms" target="_blank" rel="noopener noreferrer">Termos Comerciais</a> e seu <a href="https://www.anthropic.com/legal/data-processing-addendum" target="_blank" rel="noopener noreferrer">Adendo de Tratamento de Dados (DPA)</a>. A Anthropic <strong>não usa dados da API para treinar seus modelos</strong>. Ela retém as entradas e saídas da API por <strong>até 30 dias</strong>, ou por mais tempo somente se uma solicitação for sinalizada por violação da política de uso ou se a retenção for exigida por lei (<a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data" target="_blank" rel="noopener noreferrer">detalhes</a>).</p>
+    <p>Evite inserir no Chat informações muito sensíveis, como senhas, números de conta ou cartão, ou dados médicos — seus ou de outras pessoas.</p>
+    
+    <h2 id="s5">5. Autenticação do Dispositivo e Prevenção de Abusos</h2>
+    <p>Para impedir o uso não autorizado do nosso serviço de IA, o app usa o <strong>App Attest</strong> da Apple. No primeiro uso, seu dispositivo cria uma chave criptográfica no hardware seguro (Secure Enclave); a parte privada nunca sai do dispositivo. Nosso servidor (Cloudflare Workers KV) armazena então:</p>
+    <ul>
+      <li>um <strong>identificador da chave do dispositivo</strong> e a <strong>chave pública</strong> correspondente;</li>
+      <li>o <strong>recibo de atestação</strong> da Apple, que confirma que as solicitações vêm de uma cópia genuína do nosso app em um dispositivo Apple genuíno;</li>
+      <li>um <strong>contador de solicitações</strong>, usado para rejeitar solicitações repetidas; e</li>
+      <li>um <strong>contador de uso diário</strong>, usado para aplicar o limite de uso justo por dispositivo (atualmente, 50 solicitações de IA no Chat por dia, UTC).</li>
+    </ul>
+    <p>Esses registros formam um <strong>identificador pseudonimizado do dispositivo</strong>. Eles não estão vinculados ao seu nome, e-mail ou Apple ID, e não tentamos identificar você a partir deles. Seu dispositivo também guarda um token de acesso de curta duração (válido por 24 horas) no Keychain seguro.</p>
+    <p><strong>Dados de rede:</strong> como qualquer serviço de internet, nosso provedor de hospedagem, a Cloudflare, trata o endereço IP do seu dispositivo e informações técnicas das solicitações (como horário e status da resposta) para fornecer e proteger o serviço. Nossos próprios logs de erro registram apenas informações técnicas de erro, nunca o conteúdo das suas mensagens.</p>
+    
+    <h2 id="s6">6. Entrada por Voz</h2>
+    <p>A entrada por voz é transcrita <strong>inteiramente no seu dispositivo</strong>, com o reconhecimento de fala da Apple no próprio aparelho. Seu áudio nunca é gravado, armazenado ou enviado a nós ou a terceiros. O texto resultante aparece no campo de entrada para você revisar e só é tratado conforme a Seção 4 depois que você o envia.</p>
+    
+    <h2 id="s7">7. Adicionar Pessoas dos Contatos do iPhone</h2>
+    <p>Se você optar por adicionar pessoas dos Contatos do iPhone, o app abre o <strong>seletor de contatos do sistema da Apple</strong> (CNContactPickerViewController). O seletor roda fora do app, em um processo separado controlado pelo iOS: <strong>o Remind AI nunca tem acesso à sua agenda de contatos</strong> e não solicita permissão de acesso aos Contatos. Somente o(s) contato(s) que <strong>você selecionar</strong> é(são) compartilhado(s) com o app e, deles, apenas o <strong>nome e o sobrenome</strong> são salvos, no seu iCloud (Seção 3). Números de telefone, e-mails, fotos, endereços e outros dados de contato não são armazenados.</p>
+    <p>Os nomes importados passam a fazer parte da sua lista de Pessoas, e por isso os primeiros nomes são incluídos nas solicitações do Chat, conforme a Seção 4.</p>
+    
+    <h2 id="s8">8. Assinaturas e Pagamentos</h2>
+    <p>As assinaturas são vendidas e cobradas pela Apple, pela App Store. Nunca recebemos da Apple os dados do seu cartão, seu nome ou seu Apple ID.</p>
+    <p>Usamos o <strong>RevenueCat</strong> para validar compras e gerenciar o status da assinatura. O RevenueCat recebe seu <strong>histórico de compras e assinaturas</strong>, um <strong>identificador anônimo</strong> atribuído à sua instalação do app e informações técnicas básicas, como versão do app, tipo de dispositivo, sistema operacional e país. Veja a <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">política de privacidade do RevenueCat</a>.</p>
+    <p>Você pode gerenciar ou cancelar sua assinatura a qualquer momento em <strong>Ajustes → [seu nome] → Assinaturas</strong> no iPhone.</p>
+    
+    <h2 id="s9">9. Notificações</h2>
+    <p>As notificações de lembretes são agendadas <strong>localmente no seu dispositivo</strong> pelo iOS. Não operamos um servidor que envie notificações de lembretes, e o conteúdo dos seus lembretes nunca é enviado a um. As notificações podem ser silenciadas pelos modos de Foco ou Não Perturbe, e o iOS limita quantas podem ficar agendadas ao mesmo tempo (o Remind AI mantém as 60 mais próximas) — veja a Seção 5 dos <a href="/pt/terms">Termos de Uso</a>.</p>
+    
+    <h2 id="s10">10. Informações Sobre Outras Pessoas</h2>
+    <p>Sua lista de Pessoas e suas notas podem conter informações sobre pessoas que não usam o Remind AI. Você é responsável por ter uma base legal e, quando exigido, o consentimento delas para registrá-las, e <strong>não deve inserir informações sensíveis desnecessárias</strong> sobre outras pessoas (como saúde, religião, opinião política, vida sexual, origem racial ou étnica, dados biométricos ou financeiros, ou detalhes sobre crianças).</p>
+    <p>Pela lei brasileira, a LGPD não se aplica ao tratamento realizado por pessoa natural para fins exclusivamente particulares e não econômicos (art. 4º, I, da LGPD), o que em geral abrange suas notas privadas armazenadas no seu iCloud. Por outro lado, <strong>a Blue Sirius trata os primeiros nomes dos seus contatos (e qualquer nome completo mencionado com @) apenas em trânsito, por sua instrução e exclusivamente para interpretar seus lembretes</strong>, com base no nosso legítimo interesse em fornecer o recurso que você solicitou e com as salvaguardas descritas nesta política (dados mínimos, sem armazenamento, sem registro em logs, sem treinamento de modelos). Se você é uma pessoa mencionada por um usuário do Remind AI e tem dúvidas, fale com nosso Encarregado.</p>
+    
+    <h2 id="s11">11. Por Que Tratamos Seus Dados (Bases Legais)</h2>
+    <p>Com base na LGPD (art. 7º) e em leis equivalentes, como o GDPR, quando aplicáveis, utilizamos:</p>
+    <ul>
+      <li><strong>Seu consentimento</strong>, para enviar dados do Chat à Anthropic para processamento por IA. Você pode retirá-lo a qualquer momento nos Ajustes, sem afetar o tratamento realizado antes da retirada.</li>
+      <li><strong>Execução do contrato com você</strong>, para fornecer o app e a assinatura que você comprou e interpretar suas mensagens do Chat depois que você ativar o recurso de IA.</li>
+      <li><strong>Nosso legítimo interesse</strong> em manter o serviço seguro e prevenir abusos (autenticação de dispositivos, limitação de uso e segurança de rede) e em tratar em trânsito os primeiros nomes de terceiros, conforme a Seção 10.</li>
+      <li><strong>Cumprimento de obrigações legais</strong>, por exemplo, manter registros exigidos pela legislação tributária ou de defesa do consumidor e atender a solicitações legítimas de autoridades.</li>
+    </ul>
+    <p>Não usamos seus dados para publicidade, criação de perfis ou qualquer finalidade alheia ao funcionamento do app, e não tomamos decisões com efeitos jurídicos ou igualmente relevantes sobre você com base unicamente em tratamento automatizado.</p>
+    
+    <h2 id="s12">12. Prestadores de Serviço</h2>
+    <p>Compartilhamos dados apenas com os prestadores necessários para operar o app:</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Prestador</th><th>Finalidade</th><th>Dados envolvidos</th></tr></thead>
+      <tbody>
+        <tr><td>Apple (iCloud, App Store, App Attest, push)</td><td>Armazenamento, cobrança, verificação do dispositivo, sincronização</td><td>Seus dados no iCloud; registros de compra; atestação</td></tr>
+        <tr><td>Anthropic, PBC</td><td>Interpretação das mensagens do Chat (IA)</td><td>Mensagem do Chat, primeiros nomes de Pessoas, nome mencionado com @, título/horário/repetição de um lembrete anterior, horário e fuso horário locais</td></tr>
+        <tr><td>Cloudflare, Inc.</td><td>Hospedagem do nosso proxy; segurança</td><td>Endereço IP, metadados das solicitações, registros do identificador do dispositivo</td></tr>
+        <tr><td>RevenueCat, Inc.</td><td>Gestão de assinaturas</td><td>Histórico de compras, ID anônimo, informações técnicas</td></tr>
+      </tbody>
+    </table></div>
+    <p>Anthropic, Cloudflare e RevenueCat atuam como nossos operadores, sob acordos de tratamento de dados: <a href="https://www.anthropic.com/legal/data-processing-addendum" target="_blank" rel="noopener noreferrer">DPA da Anthropic</a>, <a href="https://www.cloudflare.com/cloudflare-customer-dpa/" target="_blank" rel="noopener noreferrer">DPA da Cloudflare</a> e <a href="https://www.revenuecat.com/dpa" target="_blank" rel="noopener noreferrer">DPA do RevenueCat</a>. Esses acordos os obrigam a usar os dados apenas para nos prestar seus serviços e a protegê-los com nível de proteção <strong>igual ou superior</strong> ao descrito nesta política. A Apple trata os dados do iCloud e da App Store conforme a <a href="https://www.apple.com/br/legal/privacy/" target="_blank" rel="noopener noreferrer">Política de Privacidade da Apple</a>.</p>
+    <p>Não vendemos nem alugamos seus dados pessoais. Poderemos divulgar dados se exigido por lei ou por ordem válida de autoridade competente. Podemos alterar ou substituir modelos e fornecedores de IA; se uma mudança afetar de forma relevante o tratamento dos seus dados, atualizaremos esta política e avisaremos você antes que ela entre em vigor, sempre que razoavelmente possível.</p>
+    
+    <h2 id="s13">13. Transferências Internacionais</h2>
+    <p>Anthropic, Cloudflare e RevenueCat estão sediadas nos <strong>Estados Unidos</strong>, e seus dados podem ser tratados lá ou em outros países onde essas empresas operam. Quando os dados saem do Brasil, a transferência é feita com base no art. 33 da LGPD, por meio das <strong>cláusulas-padrão contratuais</strong> aprovadas pela ANPD na <strong>Resolução CD/ANPD nº 19/2024</strong>, incorporadas ou complementares aos acordos de tratamento de dados dos nossos fornecedores. Para usuários no Espaço Econômico Europeu, Reino Unido ou Suíça, as transferências se baseiam nas Cláusulas Contratuais-Padrão da Comissão Europeia e/ou no EU-U.S. Data Privacy Framework, quando o fornecedor for certificado. Você pode nos pedir mais informações sobre essas salvaguardas.</p>
+    
+    <h2 id="s14">14. Por Quanto Tempo Mantemos os Dados</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Dado</th><th>Retenção</th></tr></thead>
+      <tbody>
+        <tr><td>Conteúdo do Chat (texto, nomes, lembrete anterior, fuso horário)</td><td><strong>Não armazenado por nós</strong> — passa pelo nosso proxy apenas em trânsito. A Anthropic o mantém por até 30 dias (por mais tempo somente se sinalizado por violação de política ou se exigido por lei).</td></tr>
+        <tr><td>Conversa exibida no Chat</td><td>Apenas na memória do seu dispositivo; apagada quando o app é fechado ou quando você toca em Limpar chat.</td></tr>
+        <tr><td>Contadores de uso diário</td><td>Apagados automaticamente após cerca de 26 horas.</td></tr>
+        <tr><td>Registros do App Attest do dispositivo</td><td><strong>Chave pública e contador de solicitações</strong> (registros <code>pubkey:</code>): expiração móvel de 90 dias, renovada a cada uso do serviço de IA pelo seu dispositivo, de modo que são <strong>apagados automaticamente após 90 dias de inatividade</strong>. <strong>Recibo de atestação</strong> (registros <code>receipt:</code>): apagado automaticamente <strong>90 dias após ser criado</strong>. Reinstalar o app cria um novo identificador; o anterior simplesmente expira.</td></tr>
+        <tr><td>Desafios e tokens de autenticação de curta duração</td><td>Minutos (desafios) e 24 horas (token de acesso no seu dispositivo).</td></tr>
+        <tr><td>Logs de rede e de erro da Cloudflare</td><td>Períodos curtos definidos pelo serviço de logs da Cloudflare (no máximo 30 dias), sem conteúdo de mensagens.</td></tr>
+        <tr><td>Seus lembretes, pessoas e notas</td><td>No seu iCloud ou no seu dispositivo até que você os apague (Seção 15).</td></tr>
+        <tr><td>Registros de assinatura</td><td>Mantidos pela Apple e pelo RevenueCat pelo tempo necessário para gerenciar sua assinatura e cumprir suas obrigações legais.</td></tr>
+        <tr><td>E-mails que você nos envia</td><td>Pelo tempo necessário para responder e por até 5 anos depois, para defesa em eventuais demandas (art. 27 do CDC), salvo se você pedir a exclusão antes, quando a lei permitir.</td></tr>
+      </tbody>
+    </table></div>
+    
+    <h2 id="s15">15. Retirada do Consentimento e Exclusão dos Seus Dados</h2>
+    <ul>
+      <li><strong>Interromper o processamento por IA:</strong> desative a permissão de IA do Chat nos Ajustes do app a qualquer momento. Nada mais será enviado à Anthropic.</li>
+      <li><strong>Apagar itens individuais:</strong> apague lembretes, pessoas e notas dentro do app; as exclusões são sincronizadas com o seu iCloud.</li>
+      <li><strong>Apagar todos os dados do iCloud:</strong> no iPhone, acesse <strong>Ajustes → [seu nome] → iCloud → Gerenciar Armazenamento da Conta</strong> (ou <strong>Armazenamento</strong>), selecione Remind AI, se aparecer, e apague os dados. Apenas excluir o app <strong>não</strong> apaga seus dados do iCloud.</li>
+      <li><strong>Apagar dados armazenados apenas localmente:</strong> se o app estava guardando dados apenas no seu dispositivo (Seção 3), desinstalá-lo os apaga.</li>
+      <li><strong>Limpar o Chat:</strong> toque em <strong>Limpar chat</strong> nos Ajustes.</li>
+      <li><strong>Registros do dispositivo:</strong> você não precisa fazer nada — eles expiram automaticamente após 90 dias de inatividade (recibos de atestação, 90 dias após a criação). Por serem pseudonimizados, não conseguimos vinculá-los a você a partir de um pedido por e-mail.</li>
+      <li><strong>Dados de assinatura:</strong> cancele em Ajustes → [seu nome] → Assinaturas e contate a Apple ou o RevenueCat sobre os registros deles; podemos ajudar a encaminhar o pedido.</li>
+    </ul>
+    
+    <h2 id="s16">16. Seus Direitos</h2>
+    <p>Dependendo de onde você mora, incluindo pela LGPD (art. 18) e pelo GDPR, você tem direito a:</p>
+    <ul>
+      <li>confirmar se tratamos seus dados pessoais e acessá-los;</li>
+      <li>corrigir dados incompletos, inexatos ou desatualizados;</li>
+      <li>anonimizar, bloquear ou eliminar dados desnecessários, excessivos ou tratados em desconformidade com a lei;</li>
+      <li>portabilidade dos dados;</li>
+      <li>eliminar dados tratados com base no consentimento e <strong>revogar o consentimento</strong> a qualquer momento;</li>
+      <li>saber com quais entidades públicas e privadas compartilhamos dados;</li>
+      <li>ser informado sobre a possibilidade de não fornecer consentimento e suas consequências;</li>
+      <li>opor-se a tratamento baseado em legítimo interesse e solicitar a revisão de decisões tomadas unicamente com base em tratamento automatizado; e</li>
+      <li>apresentar reclamação a uma autoridade de proteção de dados — no Brasil, a <a href="https://www.gov.br/anpd/pt-br" target="_blank" rel="noopener noreferrer">Autoridade Nacional de Proteção de Dados (ANPD)</a>.</li>
+    </ul>
+    <p>Como a maior parte dos seus dados fica na sua própria conta do iCloud ou no seu dispositivo, você pode acessá-los, alterá-los e apagá-los diretamente no app. Para qualquer outra solicitação, escreva ao nosso Encarregado em <a href="mailto:contact@getremindai.app">contact@getremindai.app</a>. Responderemos no prazo exigido por lei (pela LGPD, resposta completa a pedidos de acesso em até 15 dias).</p>
+    
+    <h2 id="s17">17. Segurança</h2>
+    <p>Usamos criptografia em trânsito (TLS), o App Attest da Apple, tokens de curta duração, tratamento rigoroso das entradas e minimização de dados (não armazenamos o conteúdo do Chat) para proteger suas informações. Nenhum sistema é perfeitamente seguro; se um incidente de segurança puder gerar risco ou dano relevante a você, comunicaremos você e a ANPD conforme exigido por lei.</p>
+    
+    <h2 id="s18">18. Idade Mínima</h2>
+    <p>O app é destinado a pessoas <strong>com 16 anos ou mais</strong>, e <strong>não coletamos conscientemente dados pessoais de menores de 16 anos</strong>. Se soubermos que um menor de 16 anos usou os recursos de IA, apagaremos os dados que tivermos sobre ele. Se você acredita que isso aconteceu, entre em contato conosco.</p>
+    
+    <h2 id="s19">19. Alterações desta Política</h2>
+    <p>Podemos atualizar esta política periodicamente. Alteraremos a data de "Última atualização" acima e, em caso de mudanças relevantes (por exemplo, um novo fornecedor de IA), avisaremos você no app ou nas notas de versão da App Store antes que a mudança entre em vigor e, quando exigido, pediremos novamente o seu consentimento.</p>
+    
+    <h2 id="s20">20. Fale Conosco</h2>
+    <p><strong>BLUE SIRIUS PARTICIPAÇÕES LTDA</strong> — CNPJ 67.257.966/0001-80<br>
+      Rua Funchal, 65, Apto. 1501, Vila Olímpia, São Paulo – SP, CEP 04551-060, Brasil<br>
+      E-mail: <a href="mailto:contact@getremindai.app">contact@getremindai.app</a><br>
+      Encarregado (DPO): Daniel Guimarães Mattos — <a href="mailto:contact@getremindai.app">contact@getremindai.app</a></p>
+
+  </div>
+
+  <!-- Back link -->
+  <div style="margin-top:48px;padding-top:32px;border-top:1px solid #E6E8F0;">
+    <a href="/" style="display:inline-flex;align-items:center;gap:8px;color:#5963F2;font-size:14px;font-weight:600;text-decoration:none;">
+      ← Voltar ao Remind AI
+    </a>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer style="background:#05060F;border-top:1px solid rgba(255,255,255,0.05);">
+  <div class="max-w-6xl mx-auto px-6 py-12">
+    <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <img src="/brand_assets/Remind%20AI%20logo.png" alt="Remind AI" style="width:30px;height:30px;border-radius:8px;opacity:0.75;">
+        <span style="font-size:14px;font-weight:600;color:rgba(255,255,255,0.5);">Remind AI</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:32px;">
+        <a href="/pt/privacy" class="footer-link" style="color:rgba(255,255,255,0.65);" aria-current="page">Política de Privacidade</a>
+        <a href="/pt/terms" class="footer-link">Termos de Uso</a>
+        <a href="/company" class="footer-link">Empresa</a>
+        <a href="#" class="footer-link">App Store</a>
+      </div>
+      <span style="font-size:13px;color:rgba(255,255,255,0.2);">© 2026 Blue Sirius Participações Ltda · CNPJ 67.257.966/0001-80 · iOS 17+</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
